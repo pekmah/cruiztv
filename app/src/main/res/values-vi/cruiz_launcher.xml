@@ -1,0 +1,11 @@
+<resources>
+    <string name="cruiz_home">Trang chủ</string>
+    <string name="cruiz_empty">Chưa có nguồn nào được lưu</string>
+    <string name="cruiz_empty_hint">Mở một trang web để bắt đầu duyệt.</string>
+    <string name="cruiz_open_url">Mở URL</string>
+    <string name="cruiz_reopen">Mở lại trang gần nhất</string>
+    <string name="cruiz_resume">Quay lại trang</string>
+    <string name="cruiz_invalid">Nhập địa chỉ HTTP hoặc HTTPS đầy đủ, không kèm tên người dùng hoặc mật khẩu.</string>
+    <string name="cruiz_http">Kết nối HTTP này không được mã hóa.</string>
+    <string name="cruiz_source_credit">CruizTV sử dụng mã nguồn của TV Bro</string>
+</resources>

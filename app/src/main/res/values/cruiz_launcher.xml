@@ -1,0 +1,13 @@
+<resources>
+    <string name="cruiz_name" translatable="false">CruizTV</string>
+    <string name="cruiz_home">Home</string>
+    <string name="cruiz_empty">No saved sources</string>
+    <string name="cruiz_empty_hint">Open a website to start browsing.</string>
+    <string name="cruiz_open_url">Open URL</string>
+    <string name="cruiz_reopen">Reopen last page</string>
+    <string name="cruiz_resume">Resume page</string>
+    <string name="cruiz_address_hint" translatable="false">https://</string>
+    <string name="cruiz_invalid">Enter a full HTTP or HTTPS address without a username or password.</string>
+    <string name="cruiz_http">This HTTP connection is unencrypted.</string>
+    <string name="cruiz_source_credit">CruizTV uses TV Bro’s source code</string>
+</resources>

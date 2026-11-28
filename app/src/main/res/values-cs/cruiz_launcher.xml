@@ -1,0 +1,11 @@
+<resources>
+    <string name="cruiz_home">Domů</string>
+    <string name="cruiz_empty">Žádné uložené zdroje</string>
+    <string name="cruiz_empty_hint">Otevřete web a začněte procházet stránky.</string>
+    <string name="cruiz_open_url">Otevřít URL</string>
+    <string name="cruiz_reopen">Znovu otevřít poslední stránku</string>
+    <string name="cruiz_resume">Zpět na stránku</string>
+    <string name="cruiz_invalid">Zadejte úplnou adresu HTTP nebo HTTPS bez uživatelského jména a hesla.</string>
+    <string name="cruiz_http">Toto připojení HTTP není šifrované.</string>
+    <string name="cruiz_source_credit">CruizTV používá zdrojový kód TV Bro</string>
+</resources>

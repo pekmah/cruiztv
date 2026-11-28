@@ -1,0 +1,11 @@
+<resources>
+    <string name="cruiz_home">Главная</string>
+    <string name="cruiz_empty">Нет сохранённых источников</string>
+    <string name="cruiz_empty_hint">Откройте сайт, чтобы начать просмотр.</string>
+    <string name="cruiz_open_url">Открыть URL</string>
+    <string name="cruiz_reopen">Снова открыть последнюю страницу</string>
+    <string name="cruiz_resume">Вернуться на страницу</string>
+    <string name="cruiz_invalid">Введите полный HTTP- или HTTPS-адрес без имени пользователя и пароля.</string>
+    <string name="cruiz_http">Это HTTP-соединение не зашифровано.</string>
+    <string name="cruiz_source_credit">CruizTV использует исходный код TV Bro</string>
+</resources>

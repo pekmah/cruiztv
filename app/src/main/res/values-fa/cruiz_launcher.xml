@@ -1,0 +1,11 @@
+<resources>
+    <string name="cruiz_home">خانه</string>
+    <string name="cruiz_empty">هیچ منبعی ذخیره نشده است</string>
+    <string name="cruiz_empty_hint">برای شروع مرور، یک وب‌سایت باز کنید.</string>
+    <string name="cruiz_open_url">باز کردن نشانی</string>
+    <string name="cruiz_reopen">باز کردن دوبارهٔ آخرین صفحه</string>
+    <string name="cruiz_resume">بازگشت به صفحه</string>
+    <string name="cruiz_invalid">یک نشانی کامل HTTP یا HTTPS بدون نام کاربری یا گذرواژه وارد کنید.</string>
+    <string name="cruiz_http">این اتصال HTTP رمزگذاری نشده است.</string>
+    <string name="cruiz_source_credit">CruizTV از کد منبع TV Bro استفاده می‌کند</string>
+</resources>

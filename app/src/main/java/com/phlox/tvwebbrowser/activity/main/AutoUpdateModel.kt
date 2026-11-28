@@ -35,6 +35,10 @@ class AutoUpdateModel: ActiveModel() {
     }
 
     fun checkUpdate(force: Boolean, onDoneCallback: () -> Unit) = modelScope.launch(Dispatchers.Main) {
+        if (!BuildConfig.BUILT_IN_AUTO_UPDATE) {
+            onDoneCallback()
+            return@launch
+        }
         if (updateChecker.versionCheckResult == null || force) {
             launch(Dispatchers.IO) {
                 try {
@@ -49,6 +53,7 @@ class AutoUpdateModel: ActiveModel() {
     }
 
     fun showUpdateDialogIfNeeded(activity: MainActivity, force: Boolean = false) {
+        if (!BuildConfig.BUILT_IN_AUTO_UPDATE) return
         val now = Calendar.getInstance()
         if (lastUpdateNotificationTime.sameDay(now) && !force) {
             return

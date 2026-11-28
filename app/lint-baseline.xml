@@ -1,0 +1,948 @@
+<?xml version='1.0' encoding='utf-8'?>
+<issues format="6" by="lint 9.5.3" type="baseline">
+    <issue id="NewApi" message="Call requires API level 29 (current min is 24): `android.provider.MediaStore.Downloads#getContentUri`" errorLine1="        val collection = MediaStore.Downloads.getContentUri(MediaStore.VOLUME_EXTERNAL_PRIMARY)" errorLine2="                                              ~~~~~~~~~~~~~">
+        <location file="src/main/java/com/phlox/tvwebbrowser/activity/main/DeviceBookmarkFiles.kt" />
+    </issue>
+    <issue id="NewApi" message="Call requires API level 29 (current min is 24): `android.provider.MediaStore.Downloads#getContentUri`" errorLine1="        val collection = MediaStore.Downloads.getContentUri(MediaStore.VOLUME_EXTERNAL_PRIMARY)" errorLine2="                                              ~~~~~~~~~~~~~">
+        <location file="src/main/java/com/phlox/tvwebbrowser/activity/main/DeviceBookmarkFiles.kt" />
+    </issue>
+    <issue id="NewApi" message="Call requires API level 26 (current min is 24): `ChannelPublisher`" errorLine1="                ChannelPublisher(context.contentResolver).find(kind)?.browsable" errorLine2="                ~~~~~~~~~~~~~~~~">
+        <location file="src/main/java/com/phlox/tvwebbrowser/channels/HomeChannels.kt" />
+    </issue>
+    <issue id="NewApi" message="Call requires API level 26 (current min is 24): `find`" errorLine1="                ChannelPublisher(context.contentResolver).find(kind)?.browsable" errorLine2="                                                          ~~~~">
+        <location file="src/main/java/com/phlox/tvwebbrowser/channels/HomeChannels.kt" />
+    </issue>
+    <issue id="NewApi" message="Call requires API level 26 (current min is 24): `ChannelPublisher`" errorLine1="        val publisher = ChannelPublisher(context.contentResolver)" errorLine2="                        ~~~~~~~~~~~~~~~~">
+        <location file="src/main/java/com/phlox/tvwebbrowser/channels/HomeChannels.kt" />
+    </issue>
+    <issue id="NewApi" message="Call requires API level 26 (current min is 24): `delete`" errorLine1="                    if (publisher.delete(kind) &gt; 0) Log.i(TAG, &quot;deleted the channel of ${kind.id}&quot;)" errorLine2="                                  ~~~~~~">
+        <location file="src/main/java/com/phlox/tvwebbrowser/channels/HomeChannels.kt" />
+    </issue>
+    <issue id="NewApi" message="Call requires API level 26 (current min is 24): `find`" errorLine1="                val existing = publisher.find(kind)" errorLine2="                                         ~~~~">
+        <location file="src/main/java/com/phlox/tvwebbrowser/channels/HomeChannels.kt" />
+    </issue>
+    <issue id="NewApi" message="Call requires API level 26 (current min is 24): `updateChannel`" errorLine1="                    existing != null -&gt; existing.id.also { publisher.updateChannel(existing, name, appLink) }" errorLine2="                                                                     ~~~~~~~~~~~~~">
+        <location file="src/main/java/com/phlox/tvwebbrowser/channels/HomeChannels.kt" />
+    </issue>
+    <issue id="NewApi" message="Call requires API level 26 (current min is 24): `create`" errorLine1="                    else -&gt; publisher.create(kind, name, appLink, logo(context))?.also { id -&gt;" errorLine2="                                      ~~~~~~">
+        <location file="src/main/java/com/phlox/tvwebbrowser/channels/HomeChannels.kt" />
+    </issue>
+    <issue id="NewApi" message="Call requires API level 26 (current min is 24): `android.media.tv.TvContract#requestChannelBrowsable`" errorLine1="                            TvContract.requestChannelBrowsable(context, id)" errorLine2="                                       ~~~~~~~~~~~~~~~~~~~~~~~">
+        <location file="src/main/java/com/phlox/tvwebbrowser/channels/HomeChannels.kt" />
+    </issue>
+    <issue id="NewApi" message="Call requires API level 26 (current min is 24): `publish`" errorLine1="                val changes = publisher.publish(channelId, kind.aspectRatio, programs)" errorLine2="                                        ~~~~~~~">
+        <location file="src/main/java/com/phlox/tvwebbrowser/channels/HomeChannels.kt" />
+    </issue>
+    <issue id="NewApi" message="Call requires API level 26 (current min is 24): `android.app.Activity#enterPictureInPictureMode`" errorLine1="            enterPictureInPictureMode(params(player?.state?.value))" errorLine2="            ~~~~~~~~~~~~~~~~~~~~~~~~~">
+        <location file="src/main/java/com/phlox/tvwebbrowser/activity/PictureInPictureActivity.kt" />
+    </issue>
+    <issue id="NewApi" message="Call requires API level 26 (current min is 24): `params`" errorLine1="            enterPictureInPictureMode(params(player?.state?.value))" errorLine2="                                      ~~~~~~">
+        <location file="src/main/java/com/phlox/tvwebbrowser/activity/PictureInPictureActivity.kt" />
+    </issue>
+    <issue id="NewApi" message="`android:defaultFocusHighlightEnabled` requires API level 26 (current min is 24)" errorLine1="        &lt;item name=&quot;android:defaultFocusHighlightEnabled&quot;&gt;false&lt;/item&gt;" errorLine2="              ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~">
+        <location file="src/main/res/values/styles.xml" />
+    </issue>
+    <issue id="NewApi" message="`android:importantForAutofill` requires API level 26 (current min is 24)" errorLine1="        &lt;item name=&quot;android:importantForAutofill&quot;&gt;no&lt;/item&gt;" errorLine2="              ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~">
+        <location file="src/main/res/values/styles.xml" />
+    </issue>
+    <issue id="ThreadConstraint" message="Statement must run from `@{Main,Ui}Thread`, incompatible with earlier code that must run from `@WorkerThread`" errorLine1="                    if (request.url.toString().startsWith(Config.HOME_PAGE_URL)) {" errorLine2="                    ^">
+        <location file="src/main/java/com/phlox/tvwebbrowser/webengine/webview/WebViewEx.kt" />
+    </issue>
+    <issue id="UnsafeOptInUsageError" message="This declaration is opt-in and its usage should be marked with `@androidx.media3.common.util.UnstableApi` or `@OptIn(markerClass = androidx.media3.common.util.UnstableApi.class)`">
+        <location file="src/main/java/com/phlox/tvwebbrowser/service/downloads/stream/DashPlan.kt" />
+    </issue>
+    <issue id="UnsafeOptInUsageError" message="This declaration is opt-in and its usage should be marked with `@androidx.media3.common.util.UnstableApi` or `@OptIn(markerClass = androidx.media3.common.util.UnstableApi.class)`">
+        <location file="src/main/java/com/phlox/tvwebbrowser/service/downloads/stream/DashPlan.kt" />
+    </issue>
+    <issue id="UnsafeOptInUsageError" message="This declaration is opt-in and its usage should be marked with `@androidx.media3.common.util.UnstableApi` or `@OptIn(markerClass = androidx.media3.common.util.UnstableApi.class)`">
+        <location file="src/main/java/com/phlox/tvwebbrowser/service/downloads/stream/DashPlan.kt" />
+    </issue>
+    <issue id="UnsafeOptInUsageError" message="This declaration is opt-in and its usage should be marked with `@androidx.media3.common.util.UnstableApi` or `@OptIn(markerClass = androidx.media3.common.util.UnstableApi.class)`">
+        <location file="src/main/java/com/phlox/tvwebbrowser/service/downloads/stream/DashPlan.kt" />
+    </issue>
+    <issue id="UnsafeOptInUsageError" message="This declaration is opt-in and its usage should be marked with `@androidx.media3.common.util.UnstableApi` or `@OptIn(markerClass = androidx.media3.common.util.UnstableApi.class)`">
+        <location file="src/main/java/com/phlox/tvwebbrowser/service/downloads/stream/DashPlan.kt" />
+    </issue>
+    <issue id="UnsafeOptInUsageError" message="This declaration is opt-in and its usage should be marked with `@androidx.media3.common.util.UnstableApi` or `@OptIn(markerClass = androidx.media3.common.util.UnstableApi.class)`">
+        <location file="src/main/java/com/phlox/tvwebbrowser/service/downloads/stream/DashPlan.kt" />
+    </issue>
+    <issue id="UnsafeOptInUsageError" message="This declaration is opt-in and its usage should be marked with `@androidx.media3.common.util.UnstableApi` or `@OptIn(markerClass = androidx.media3.common.util.UnstableApi.class)`">
+        <location file="src/main/java/com/phlox/tvwebbrowser/service/downloads/stream/DashPlan.kt" />
+    </issue>
+    <issue id="UnsafeOptInUsageError" message="This declaration is opt-in and its usage should be marked with `@androidx.media3.common.util.UnstableApi` or `@OptIn(markerClass = androidx.media3.common.util.UnstableApi.class)`">
+        <location file="src/main/java/com/phlox/tvwebbrowser/service/downloads/stream/DashPlan.kt" />
+    </issue>
+    <issue id="UnsafeOptInUsageError" message="This declaration is opt-in and its usage should be marked with `@androidx.media3.common.util.UnstableApi` or `@OptIn(markerClass = androidx.media3.common.util.UnstableApi.class)`">
+        <location file="src/main/java/com/phlox/tvwebbrowser/service/downloads/stream/DashPlan.kt" />
+    </issue>
+    <issue id="UnsafeOptInUsageError" message="This declaration is opt-in and its usage should be marked with `@androidx.media3.common.util.UnstableApi` or `@OptIn(markerClass = androidx.media3.common.util.UnstableApi.class)`">
+        <location file="src/main/java/com/phlox/tvwebbrowser/service/downloads/stream/DashPlan.kt" />
+    </issue>
+    <issue id="UnsafeOptInUsageError" message="This declaration is opt-in and its usage should be marked with `@androidx.media3.common.util.UnstableApi` or `@OptIn(markerClass = androidx.media3.common.util.UnstableApi.class)`">
+        <location file="src/main/java/com/phlox/tvwebbrowser/service/downloads/stream/DashPlan.kt" />
+    </issue>
+    <issue id="UnsafeOptInUsageError" message="This declaration is opt-in and its usage should be marked with `@androidx.media3.common.util.UnstableApi` or `@OptIn(markerClass = androidx.media3.common.util.UnstableApi.class)`">
+        <location file="src/main/java/com/phlox/tvwebbrowser/service/downloads/stream/DashPlan.kt" />
+    </issue>
+    <issue id="UnsafeOptInUsageError" message="This declaration is opt-in and its usage should be marked with `@androidx.media3.common.util.UnstableApi` or `@OptIn(markerClass = androidx.media3.common.util.UnstableApi.class)`">
+        <location file="src/main/java/com/phlox/tvwebbrowser/service/downloads/stream/DashPlan.kt" />
+    </issue>
+    <issue id="UnsafeOptInUsageError" message="This declaration is opt-in and its usage should be marked with `@androidx.media3.common.util.UnstableApi` or `@OptIn(markerClass = androidx.media3.common.util.UnstableApi.class)`">
+        <location file="src/main/java/com/phlox/tvwebbrowser/service/downloads/stream/DashPlan.kt" />
+    </issue>
+    <issue id="UnsafeOptInUsageError" message="This declaration is opt-in and its usage should be marked with `@androidx.media3.common.util.UnstableApi` or `@OptIn(markerClass = androidx.media3.common.util.UnstableApi.class)`">
+        <location file="src/main/java/com/phlox/tvwebbrowser/service/downloads/stream/DashPlan.kt" />
+    </issue>
+    <issue id="UnsafeOptInUsageError" message="This declaration is opt-in and its usage should be marked with `@androidx.media3.common.util.UnstableApi` or `@OptIn(markerClass = androidx.media3.common.util.UnstableApi.class)`">
+        <location file="src/main/java/com/phlox/tvwebbrowser/service/downloads/stream/DashPlan.kt" />
+    </issue>
+    <issue id="UnsafeOptInUsageError" message="This declaration is opt-in and its usage should be marked with `@androidx.media3.common.util.UnstableApi` or `@OptIn(markerClass = androidx.media3.common.util.UnstableApi.class)`">
+        <location file="src/main/java/com/phlox/tvwebbrowser/service/downloads/stream/DashPlan.kt" />
+    </issue>
+    <issue id="UnsafeOptInUsageError" message="This declaration is opt-in and its usage should be marked with `@androidx.media3.common.util.UnstableApi` or `@OptIn(markerClass = androidx.media3.common.util.UnstableApi.class)`">
+        <location file="src/main/java/com/phlox/tvwebbrowser/service/downloads/stream/DashPlan.kt" />
+    </issue>
+    <issue id="UnsafeOptInUsageError" message="This declaration is opt-in and its usage should be marked with `@androidx.media3.common.util.UnstableApi` or `@OptIn(markerClass = androidx.media3.common.util.UnstableApi.class)`" errorLine1="    fun parse(text: String, url: String): DashManifest {" errorLine2="                                          ~~~~~~~~~~~~">
+        <location file="src/main/java/com/phlox/tvwebbrowser/service/downloads/stream/DashPlan.kt" />
+    </issue>
+    <issue id="UnsafeOptInUsageError" message="This declaration is opt-in and its usage should be marked with `@androidx.media3.common.util.UnstableApi` or `@OptIn(markerClass = androidx.media3.common.util.UnstableApi.class)`" errorLine1="        return DashManifestParser().parse(Uri.parse(url), ByteArrayInputStream(text.toByteArray()))" errorLine2="               ~~~~~~~~~~~~~~~~~~">
+        <location file="src/main/java/com/phlox/tvwebbrowser/service/downloads/stream/DashPlan.kt" />
+    </issue>
+    <issue id="UnsafeOptInUsageError" message="This declaration is opt-in and its usage should be marked with `@androidx.media3.common.util.UnstableApi` or `@OptIn(markerClass = androidx.media3.common.util.UnstableApi.class)`" errorLine1="        return DashManifestParser().parse(Uri.parse(url), ByteArrayInputStream(text.toByteArray()))" errorLine2="                                    ~~~~~">
+        <location file="src/main/java/com/phlox/tvwebbrowser/service/downloads/stream/DashPlan.kt" />
+    </issue>
+    <issue id="UnsafeOptInUsageError" message="This declaration is opt-in and its usage should be marked with `@androidx.media3.common.util.UnstableApi` or `@OptIn(markerClass = androidx.media3.common.util.UnstableApi.class)`" errorLine1="    fun check(manifest: DashManifest) {" errorLine2="                        ~~~~~~~~~~~~">
+        <location file="src/main/java/com/phlox/tvwebbrowser/service/downloads/stream/DashPlan.kt" />
+    </issue>
+    <issue id="UnsafeOptInUsageError" message="This declaration is opt-in and its usage should be marked with `@androidx.media3.common.util.UnstableApi` or `@OptIn(markerClass = androidx.media3.common.util.UnstableApi.class)`" errorLine1="        if (manifest.dynamic) throw UnsupportedStreamException(StreamProblem.LIVE)" errorLine2="                     ~~~~~~~">
+        <location file="src/main/java/com/phlox/tvwebbrowser/service/downloads/stream/DashPlan.kt" />
+    </issue>
+    <issue id="UnsafeOptInUsageError" message="This declaration is opt-in and its usage should be marked with `@androidx.media3.common.util.UnstableApi` or `@OptIn(markerClass = androidx.media3.common.util.UnstableApi.class)`" errorLine1="        if (manifest.getPeriodCount() == 0) throw UnsupportedStreamException(StreamProblem.EMPTY)" errorLine2="                     ~~~~~~~~~~~~~~">
+        <location file="src/main/java/com/phlox/tvwebbrowser/service/downloads/stream/DashPlan.kt" />
+    </issue>
+    <issue id="UnsafeOptInUsageError" message="This declaration is opt-in and its usage should be marked with `@androidx.media3.common.util.UnstableApi` or `@OptIn(markerClass = androidx.media3.common.util.UnstableApi.class)`" errorLine1="    fun videos(period: Period): List&lt;Representation&gt; = representations(period, C.TRACK_TYPE_VIDEO)" errorLine2="                       ~~~~~~">
+        <location file="src/main/java/com/phlox/tvwebbrowser/service/downloads/stream/DashPlan.kt" />
+    </issue>
+    <issue id="UnsafeOptInUsageError" message="This declaration is opt-in and its usage should be marked with `@androidx.media3.common.util.UnstableApi` or `@OptIn(markerClass = androidx.media3.common.util.UnstableApi.class)`" errorLine1="    fun videos(period: Period): List&lt;Representation&gt; = representations(period, C.TRACK_TYPE_VIDEO)" errorLine2="                                     ~~~~~~~~~~~~~~">
+        <location file="src/main/java/com/phlox/tvwebbrowser/service/downloads/stream/DashPlan.kt" />
+    </issue>
+    <issue id="UnsafeOptInUsageError" message="This declaration is opt-in and its usage should be marked with `@androidx.media3.common.util.UnstableApi` or `@OptIn(markerClass = androidx.media3.common.util.UnstableApi.class)`" errorLine1="    fun audios(period: Period): List&lt;Representation&gt; = representations(period, C.TRACK_TYPE_AUDIO)" errorLine2="                       ~~~~~~">
+        <location file="src/main/java/com/phlox/tvwebbrowser/service/downloads/stream/DashPlan.kt" />
+    </issue>
+    <issue id="UnsafeOptInUsageError" message="This declaration is opt-in and its usage should be marked with `@androidx.media3.common.util.UnstableApi` or `@OptIn(markerClass = androidx.media3.common.util.UnstableApi.class)`" errorLine1="    fun audios(period: Period): List&lt;Representation&gt; = representations(period, C.TRACK_TYPE_AUDIO)" errorLine2="                                     ~~~~~~~~~~~~~~">
+        <location file="src/main/java/com/phlox/tvwebbrowser/service/downloads/stream/DashPlan.kt" />
+    </issue>
+    <issue id="UnsafeOptInUsageError" message="This declaration is opt-in and its usage should be marked with `@androidx.media3.common.util.UnstableApi` or `@OptIn(markerClass = androidx.media3.common.util.UnstableApi.class)`" errorLine1="    private fun representations(period: Period, type: Int): List&lt;Representation&gt; =" errorLine2="                                        ~~~~~~">
+        <location file="src/main/java/com/phlox/tvwebbrowser/service/downloads/stream/DashPlan.kt" />
+    </issue>
+    <issue id="UnsafeOptInUsageError" message="This declaration is opt-in and its usage should be marked with `@androidx.media3.common.util.UnstableApi` or `@OptIn(markerClass = androidx.media3.common.util.UnstableApi.class)`" errorLine1="    private fun representations(period: Period, type: Int): List&lt;Representation&gt; =" errorLine2="                                                                 ~~~~~~~~~~~~~~">
+        <location file="src/main/java/com/phlox/tvwebbrowser/service/downloads/stream/DashPlan.kt" />
+    </issue>
+    <issue id="UnsafeOptInUsageError" message="This declaration is opt-in and its usage should be marked with `@androidx.media3.common.util.UnstableApi` or `@OptIn(markerClass = androidx.media3.common.util.UnstableApi.class)`" errorLine1="        period.adaptationSets.filter { it.type == type }.flatMap { it.representations }" errorLine2="               ~~~~~~~~~~~~~~">
+        <location file="src/main/java/com/phlox/tvwebbrowser/service/downloads/stream/DashPlan.kt" />
+    </issue>
+    <issue id="UnsafeOptInUsageError" message="This declaration is opt-in and its usage should be marked with `@androidx.media3.common.util.UnstableApi` or `@OptIn(markerClass = androidx.media3.common.util.UnstableApi.class)`" errorLine1="        period.adaptationSets.filter { it.type == type }.flatMap { it.representations }" errorLine2="                                          ~~~~">
+        <location file="src/main/java/com/phlox/tvwebbrowser/service/downloads/stream/DashPlan.kt" />
+    </issue>
+    <issue id="UnsafeOptInUsageError" message="This declaration is opt-in and its usage should be marked with `@androidx.media3.common.util.UnstableApi` or `@OptIn(markerClass = androidx.media3.common.util.UnstableApi.class)`" errorLine1="        period.adaptationSets.filter { it.type == type }.flatMap { it.representations }" errorLine2="                                                                      ~~~~~~~~~~~~~~~">
+        <location file="src/main/java/com/phlox/tvwebbrowser/service/downloads/stream/DashPlan.kt" />
+    </issue>
+    <issue id="UnsafeOptInUsageError" message="This declaration is opt-in and its usage should be marked with `@androidx.media3.common.util.UnstableApi` or `@OptIn(markerClass = androidx.media3.common.util.UnstableApi.class)`" errorLine1="    fun isProtected(representation: Representation) = representation.format.drmInitData != null" errorLine2="                                    ~~~~~~~~~~~~~~">
+        <location file="src/main/java/com/phlox/tvwebbrowser/service/downloads/stream/DashPlan.kt" />
+    </issue>
+    <issue id="UnsafeOptInUsageError" message="This declaration is opt-in and its usage should be marked with `@androidx.media3.common.util.UnstableApi` or `@OptIn(markerClass = androidx.media3.common.util.UnstableApi.class)`" errorLine1="    fun isProtected(representation: Representation) = representation.format.drmInitData != null" errorLine2="                                                                     ~~~~~~">
+        <location file="src/main/java/com/phlox/tvwebbrowser/service/downloads/stream/DashPlan.kt" />
+    </issue>
+    <issue id="UnsafeOptInUsageError" message="This declaration is opt-in and its usage should be marked with `@androidx.media3.common.util.UnstableApi` or `@OptIn(markerClass = androidx.media3.common.util.UnstableApi.class)`" errorLine1="    fun isProtected(representation: Representation) = representation.format.drmInitData != null" errorLine2="                                                                            ~~~~~~~~~~~">
+        <location file="src/main/java/com/phlox/tvwebbrowser/service/downloads/stream/DashPlan.kt" />
+    </issue>
+    <issue id="UnsafeOptInUsageError" message="This declaration is opt-in and its usage should be marked with `@androidx.media3.common.util.UnstableApi` or `@OptIn(markerClass = androidx.media3.common.util.UnstableApi.class)`" errorLine1="    fun chooseVideo(period: Period, spec: StreamSpec): Representation? {" errorLine2="                            ~~~~~~">
+        <location file="src/main/java/com/phlox/tvwebbrowser/service/downloads/stream/DashPlan.kt" />
+    </issue>
+    <issue id="UnsafeOptInUsageError" message="This declaration is opt-in and its usage should be marked with `@androidx.media3.common.util.UnstableApi` or `@OptIn(markerClass = androidx.media3.common.util.UnstableApi.class)`" errorLine1="    fun chooseVideo(period: Period, spec: StreamSpec): Representation? {" errorLine2="                                                       ~~~~~~~~~~~~~~~">
+        <location file="src/main/java/com/phlox/tvwebbrowser/service/downloads/stream/DashPlan.kt" />
+    </issue>
+    <issue id="UnsafeOptInUsageError" message="This declaration is opt-in and its usage should be marked with `@androidx.media3.common.util.UnstableApi` or `@OptIn(markerClass = androidx.media3.common.util.UnstableApi.class)`" errorLine1="        videos.firstOrNull { it.format.id != null &amp;&amp; it.format.id == spec.videoId }?.let { return it }" errorLine2="                                ~~~~~~">
+        <location file="src/main/java/com/phlox/tvwebbrowser/service/downloads/stream/DashPlan.kt" />
+    </issue>
+    <issue id="UnsafeOptInUsageError" message="This declaration is opt-in and its usage should be marked with `@androidx.media3.common.util.UnstableApi` or `@OptIn(markerClass = androidx.media3.common.util.UnstableApi.class)`" errorLine1="        videos.firstOrNull { it.format.id != null &amp;&amp; it.format.id == spec.videoId }?.let { return it }" errorLine2="                                                        ~~~~~~">
+        <location file="src/main/java/com/phlox/tvwebbrowser/service/downloads/stream/DashPlan.kt" />
+    </issue>
+    <issue id="UnsafeOptInUsageError" message="This declaration is opt-in and its usage should be marked with `@androidx.media3.common.util.UnstableApi` or `@OptIn(markerClass = androidx.media3.common.util.UnstableApi.class)`" errorLine1="        val sameHeight = videos.filter { it.format.height == height }.ifEmpty { videos }" errorLine2="                                            ~~~~~~">
+        <location file="src/main/java/com/phlox/tvwebbrowser/service/downloads/stream/DashPlan.kt" />
+    </issue>
+    <issue id="UnsafeOptInUsageError" message="This declaration is opt-in and its usage should be marked with `@androidx.media3.common.util.UnstableApi` or `@OptIn(markerClass = androidx.media3.common.util.UnstableApi.class)`" errorLine1="        return sameHeight.minByOrNull { abs(it.format.bitrate.toLong() - (spec.videoBitrate ?: Int.MAX_VALUE)) }" errorLine2="                                               ~~~~~~">
+        <location file="src/main/java/com/phlox/tvwebbrowser/service/downloads/stream/DashPlan.kt" />
+    </issue>
+    <issue id="UnsafeOptInUsageError" message="This declaration is opt-in and its usage should be marked with `@androidx.media3.common.util.UnstableApi` or `@OptIn(markerClass = androidx.media3.common.util.UnstableApi.class)`" errorLine1="        return sameHeight.minByOrNull { abs(it.format.bitrate.toLong() - (spec.videoBitrate ?: Int.MAX_VALUE)) }" errorLine2="                                                      ~~~~~~~">
+        <location file="src/main/java/com/phlox/tvwebbrowser/service/downloads/stream/DashPlan.kt" />
+    </issue>
+    <issue id="UnsafeOptInUsageError" message="This declaration is opt-in and its usage should be marked with `@androidx.media3.common.util.UnstableApi` or `@OptIn(markerClass = androidx.media3.common.util.UnstableApi.class)`" errorLine1="    fun chooseAudio(period: Period, spec: StreamSpec): Representation? {" errorLine2="                            ~~~~~~">
+        <location file="src/main/java/com/phlox/tvwebbrowser/service/downloads/stream/DashPlan.kt" />
+    </issue>
+    <issue id="UnsafeOptInUsageError" message="This declaration is opt-in and its usage should be marked with `@androidx.media3.common.util.UnstableApi` or `@OptIn(markerClass = androidx.media3.common.util.UnstableApi.class)`" errorLine1="    fun chooseAudio(period: Period, spec: StreamSpec): Representation? {" errorLine2="                                                       ~~~~~~~~~~~~~~~">
+        <location file="src/main/java/com/phlox/tvwebbrowser/service/downloads/stream/DashPlan.kt" />
+    </issue>
+    <issue id="UnsafeOptInUsageError" message="This declaration is opt-in and its usage should be marked with `@androidx.media3.common.util.UnstableApi` or `@OptIn(markerClass = androidx.media3.common.util.UnstableApi.class)`" errorLine1="        val audios = audios(period).filter { !isProtected(it) &amp;&amp; StreamMuxer.isSupported(it.format) }" errorLine2="                                                                                            ~~~~~~">
+        <location file="src/main/java/com/phlox/tvwebbrowser/service/downloads/stream/DashPlan.kt" />
+    </issue>
+    <issue id="UnsafeOptInUsageError" message="This declaration is opt-in and its usage should be marked with `@androidx.media3.common.util.UnstableApi` or `@OptIn(markerClass = androidx.media3.common.util.UnstableApi.class)`" errorLine1="        audios.firstOrNull { it.format.id != null &amp;&amp; it.format.id == spec.audioId }?.let { return it }" errorLine2="                                ~~~~~~">
+        <location file="src/main/java/com/phlox/tvwebbrowser/service/downloads/stream/DashPlan.kt" />
+    </issue>
+    <issue id="UnsafeOptInUsageError" message="This declaration is opt-in and its usage should be marked with `@androidx.media3.common.util.UnstableApi` or `@OptIn(markerClass = androidx.media3.common.util.UnstableApi.class)`" errorLine1="        audios.firstOrNull { it.format.id != null &amp;&amp; it.format.id == spec.audioId }?.let { return it }" errorLine2="                                                        ~~~~~~">
+        <location file="src/main/java/com/phlox/tvwebbrowser/service/downloads/stream/DashPlan.kt" />
+    </issue>
+    <issue id="UnsafeOptInUsageError" message="This declaration is opt-in and its usage should be marked with `@androidx.media3.common.util.UnstableApi` or `@OptIn(markerClass = androidx.media3.common.util.UnstableApi.class)`" errorLine1="            audios.filter { it.format.language == language }.maxByOrNull { it.format.bitrate }?.let { return it }" errorLine2="                               ~~~~~~">
+        <location file="src/main/java/com/phlox/tvwebbrowser/service/downloads/stream/DashPlan.kt" />
+    </issue>
+    <issue id="UnsafeOptInUsageError" message="This declaration is opt-in and its usage should be marked with `@androidx.media3.common.util.UnstableApi` or `@OptIn(markerClass = androidx.media3.common.util.UnstableApi.class)`" errorLine1="            audios.filter { it.format.language == language }.maxByOrNull { it.format.bitrate }?.let { return it }" errorLine2="                                                                              ~~~~~~">
+        <location file="src/main/java/com/phlox/tvwebbrowser/service/downloads/stream/DashPlan.kt" />
+    </issue>
+    <issue id="UnsafeOptInUsageError" message="This declaration is opt-in and its usage should be marked with `@androidx.media3.common.util.UnstableApi` or `@OptIn(markerClass = androidx.media3.common.util.UnstableApi.class)`" errorLine1="            audios.filter { it.format.language == language }.maxByOrNull { it.format.bitrate }?.let { return it }" errorLine2="                                                                                     ~~~~~~~">
+        <location file="src/main/java/com/phlox/tvwebbrowser/service/downloads/stream/DashPlan.kt" />
+    </issue>
+    <issue id="UnsafeOptInUsageError" message="This declaration is opt-in and its usage should be marked with `@androidx.media3.common.util.UnstableApi` or `@OptIn(markerClass = androidx.media3.common.util.UnstableApi.class)`" errorLine1="    fun defaultAudio(period: Period): Representation? {" errorLine2="                             ~~~~~~">
+        <location file="src/main/java/com/phlox/tvwebbrowser/service/downloads/stream/DashPlan.kt" />
+    </issue>
+    <issue id="UnsafeOptInUsageError" message="This declaration is opt-in and its usage should be marked with `@androidx.media3.common.util.UnstableApi` or `@OptIn(markerClass = androidx.media3.common.util.UnstableApi.class)`" errorLine1="    fun defaultAudio(period: Period): Representation? {" errorLine2="                                      ~~~~~~~~~~~~~~~">
+        <location file="src/main/java/com/phlox/tvwebbrowser/service/downloads/stream/DashPlan.kt" />
+    </issue>
+    <issue id="UnsafeOptInUsageError" message="This declaration is opt-in and its usage should be marked with `@androidx.media3.common.util.UnstableApi` or `@OptIn(markerClass = androidx.media3.common.util.UnstableApi.class)`" errorLine1="        val audios = audios(period).filter { !isProtected(it) &amp;&amp; StreamMuxer.isSupported(it.format) }" errorLine2="                                                                                            ~~~~~~">
+        <location file="src/main/java/com/phlox/tvwebbrowser/service/downloads/stream/DashPlan.kt" />
+    </issue>
+    <issue id="UnsafeOptInUsageError" message="This declaration is opt-in and its usage should be marked with `@androidx.media3.common.util.UnstableApi` or `@OptIn(markerClass = androidx.media3.common.util.UnstableApi.class)`" errorLine1="        val chosen = audios.filter { languageOf(it.format) == system }.ifEmpty {" errorLine2="                                                   ~~~~~~">
+        <location file="src/main/java/com/phlox/tvwebbrowser/service/downloads/stream/DashPlan.kt" />
+    </issue>
+    <issue id="UnsafeOptInUsageError" message="This declaration is opt-in and its usage should be marked with `@androidx.media3.common.util.UnstableApi` or `@OptIn(markerClass = androidx.media3.common.util.UnstableApi.class)`" errorLine1="            audios.filter { it.format.selectionFlags and C.SELECTION_FLAG_DEFAULT != 0 || it.format.roleFlags and C.ROLE_FLAG_MAIN != 0 }" errorLine2="                               ~~~~~~">
+        <location file="src/main/java/com/phlox/tvwebbrowser/service/downloads/stream/DashPlan.kt" />
+    </issue>
+    <issue id="UnsafeOptInUsageError" message="This declaration is opt-in and its usage should be marked with `@androidx.media3.common.util.UnstableApi` or `@OptIn(markerClass = androidx.media3.common.util.UnstableApi.class)`" errorLine1="            audios.filter { it.format.selectionFlags and C.SELECTION_FLAG_DEFAULT != 0 || it.format.roleFlags and C.ROLE_FLAG_MAIN != 0 }" errorLine2="                                                                                             ~~~~~~">
+        <location file="src/main/java/com/phlox/tvwebbrowser/service/downloads/stream/DashPlan.kt" />
+    </issue>
+    <issue id="UnsafeOptInUsageError" message="This declaration is opt-in and its usage should be marked with `@androidx.media3.common.util.UnstableApi` or `@OptIn(markerClass = androidx.media3.common.util.UnstableApi.class)`" errorLine1="        return chosen.maxByOrNull { it.format.bitrate }" errorLine2="                                       ~~~~~~">
+        <location file="src/main/java/com/phlox/tvwebbrowser/service/downloads/stream/DashPlan.kt" />
+    </issue>
+    <issue id="UnsafeOptInUsageError" message="This declaration is opt-in and its usage should be marked with `@androidx.media3.common.util.UnstableApi` or `@OptIn(markerClass = androidx.media3.common.util.UnstableApi.class)`" errorLine1="        return chosen.maxByOrNull { it.format.bitrate }" errorLine2="                                              ~~~~~~~">
+        <location file="src/main/java/com/phlox/tvwebbrowser/service/downloads/stream/DashPlan.kt" />
+    </issue>
+    <issue id="UnsafeOptInUsageError" message="This declaration is opt-in and its usage should be marked with `@androidx.media3.common.util.UnstableApi` or `@OptIn(markerClass = androidx.media3.common.util.UnstableApi.class)`" errorLine1="    fun plan(manifest: DashManifest, spec: StreamSpec): StreamPlan {" errorLine2="                       ~~~~~~~~~~~~">
+        <location file="src/main/java/com/phlox/tvwebbrowser/service/downloads/stream/DashPlan.kt" />
+    </issue>
+    <issue id="UnsafeOptInUsageError" message="This declaration is opt-in and its usage should be marked with `@androidx.media3.common.util.UnstableApi` or `@OptIn(markerClass = androidx.media3.common.util.UnstableApi.class)`" errorLine1="        for (i in 0 until manifest.getPeriodCount()) {" errorLine2="                                   ~~~~~~~~~~~~~~">
+        <location file="src/main/java/com/phlox/tvwebbrowser/service/downloads/stream/DashPlan.kt" />
+    </issue>
+    <issue id="UnsafeOptInUsageError" message="This declaration is opt-in and its usage should be marked with `@androidx.media3.common.util.UnstableApi` or `@OptIn(markerClass = androidx.media3.common.util.UnstableApi.class)`" errorLine1="            val period = manifest.getPeriod(i)" errorLine2="                ~~~~~~">
+        <location file="src/main/java/com/phlox/tvwebbrowser/service/downloads/stream/DashPlan.kt" />
+    </issue>
+    <issue id="UnsafeOptInUsageError" message="This declaration is opt-in and its usage should be marked with `@androidx.media3.common.util.UnstableApi` or `@OptIn(markerClass = androidx.media3.common.util.UnstableApi.class)`" errorLine1="            val period = manifest.getPeriod(i)" errorLine2="                                  ~~~~~~~~~">
+        <location file="src/main/java/com/phlox/tvwebbrowser/service/downloads/stream/DashPlan.kt" />
+    </issue>
+    <issue id="UnsafeOptInUsageError" message="This declaration is opt-in and its usage should be marked with `@androidx.media3.common.util.UnstableApi` or `@OptIn(markerClass = androidx.media3.common.util.UnstableApi.class)`" errorLine1="            val durationUs = manifest.getPeriodDurationUs(i)" errorLine2="                                      ~~~~~~~~~~~~~~~~~~~">
+        <location file="src/main/java/com/phlox/tvwebbrowser/service/downloads/stream/DashPlan.kt" />
+    </issue>
+    <issue id="UnsafeOptInUsageError" message="This declaration is opt-in and its usage should be marked with `@androidx.media3.common.util.UnstableApi` or `@OptIn(markerClass = androidx.media3.common.util.UnstableApi.class)`" errorLine1="            val periodVideo = chooseVideo(period, spec)" errorLine2="                ~~~~~~~~~~~">
+        <location file="src/main/java/com/phlox/tvwebbrowser/service/downloads/stream/DashPlan.kt" />
+    </issue>
+    <issue id="UnsafeOptInUsageError" message="This declaration is opt-in and its usage should be marked with `@androidx.media3.common.util.UnstableApi` or `@OptIn(markerClass = androidx.media3.common.util.UnstableApi.class)`" errorLine1="            video.add(periodVideo, i, period.startMs * 1000, durationUs)" errorLine2="                                             ~~~~~~~">
+        <location file="src/main/java/com/phlox/tvwebbrowser/service/downloads/stream/DashPlan.kt" />
+    </issue>
+    <issue id="UnsafeOptInUsageError" message="This declaration is opt-in and its usage should be marked with `@androidx.media3.common.util.UnstableApi` or `@OptIn(markerClass = androidx.media3.common.util.UnstableApi.class)`" errorLine1="            chooseAudio(period, spec)?.let { audio.add(it, i, period.startMs * 1000, durationUs) }" errorLine2="                                                                     ~~~~~~~">
+        <location file="src/main/java/com/phlox/tvwebbrowser/service/downloads/stream/DashPlan.kt" />
+    </issue>
+    <issue id="UnsafeOptInUsageError" message="This declaration is opt-in and its usage should be marked with `@androidx.media3.common.util.UnstableApi` or `@OptIn(markerClass = androidx.media3.common.util.UnstableApi.class)`" errorLine1="        val durationUs = (0 until manifest.getPeriodCount()).sumOf { manifest.getPeriodDurationUs(it) }" errorLine2="                                           ~~~~~~~~~~~~~~">
+        <location file="src/main/java/com/phlox/tvwebbrowser/service/downloads/stream/DashPlan.kt" />
+    </issue>
+    <issue id="UnsafeOptInUsageError" message="This declaration is opt-in and its usage should be marked with `@androidx.media3.common.util.UnstableApi` or `@OptIn(markerClass = androidx.media3.common.util.UnstableApi.class)`" errorLine1="        val durationUs = (0 until manifest.getPeriodCount()).sumOf { manifest.getPeriodDurationUs(it) }" errorLine2="                                                                              ~~~~~~~~~~~~~~~~~~~">
+        <location file="src/main/java/com/phlox/tvwebbrowser/service/downloads/stream/DashPlan.kt" />
+    </issue>
+    <issue id="UnsafeOptInUsageError" message="This declaration is opt-in and its usage should be marked with `@androidx.media3.common.util.UnstableApi` or `@OptIn(markerClass = androidx.media3.common.util.UnstableApi.class)`" errorLine1="        fun add(representation: Representation, part: Int, periodStartUs: Long, periodDurationUs: Long) {" errorLine2="                                ~~~~~~~~~~~~~~">
+        <location file="src/main/java/com/phlox/tvwebbrowser/service/downloads/stream/DashPlan.kt" />
+    </issue>
+    <issue id="UnsafeOptInUsageError" message="This declaration is opt-in and its usage should be marked with `@androidx.media3.common.util.UnstableApi` or `@OptIn(markerClass = androidx.media3.common.util.UnstableApi.class)`" errorLine1="            val base = representation.baseUrls.first().url" errorLine2="                                      ~~~~~~~~">
+        <location file="src/main/java/com/phlox/tvwebbrowser/service/downloads/stream/DashPlan.kt" />
+    </issue>
+    <issue id="UnsafeOptInUsageError" message="This declaration is opt-in and its usage should be marked with `@androidx.media3.common.util.UnstableApi` or `@OptIn(markerClass = androidx.media3.common.util.UnstableApi.class)`" errorLine1="            val base = representation.baseUrls.first().url" errorLine2="                                                       ~~~">
+        <location file="src/main/java/com/phlox/tvwebbrowser/service/downloads/stream/DashPlan.kt" />
+    </issue>
+    <issue id="UnsafeOptInUsageError" message="This declaration is opt-in and its usage should be marked with `@androidx.media3.common.util.UnstableApi` or `@OptIn(markerClass = androidx.media3.common.util.UnstableApi.class)`" errorLine1="            val index: DashSegmentIndex? = if (representation is Representation.MultiSegmentRepresentation) {" errorLine2="                       ~~~~~~~~~~~~~~~~~">
+        <location file="src/main/java/com/phlox/tvwebbrowser/service/downloads/stream/DashPlan.kt" />
+    </issue>
+    <issue id="UnsafeOptInUsageError" message="This declaration is opt-in and its usage should be marked with `@androidx.media3.common.util.UnstableApi` or `@OptIn(markerClass = androidx.media3.common.util.UnstableApi.class)`" errorLine1="            val index: DashSegmentIndex? = if (representation is Representation.MultiSegmentRepresentation) {" errorLine2="                                                                 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~">
+        <location file="src/main/java/com/phlox/tvwebbrowser/service/downloads/stream/DashPlan.kt" />
+    </issue>
+    <issue id="UnsafeOptInUsageError" message="This declaration is opt-in and its usage should be marked with `@androidx.media3.common.util.UnstableApi` or `@OptIn(markerClass = androidx.media3.common.util.UnstableApi.class)`" errorLine1="                representation.index" errorLine2="                               ~~~~~">
+        <location file="src/main/java/com/phlox/tvwebbrowser/service/downloads/stream/DashPlan.kt" />
+    </issue>
+    <issue id="UnsafeOptInUsageError" message="This declaration is opt-in and its usage should be marked with `@androidx.media3.common.util.UnstableApi` or `@OptIn(markerClass = androidx.media3.common.util.UnstableApi.class)`" errorLine1="            val count = index.getSegmentCount(periodDurationUs)" errorLine2="                              ~~~~~~~~~~~~~~~">
+        <location file="src/main/java/com/phlox/tvwebbrowser/service/downloads/stream/DashPlan.kt" />
+    </issue>
+    <issue id="UnsafeOptInUsageError" message="This declaration is opt-in and its usage should be marked with `@androidx.media3.common.util.UnstableApi` or `@OptIn(markerClass = androidx.media3.common.util.UnstableApi.class)`" errorLine1="            if (count == DashSegmentIndex.INDEX_UNBOUNDED.toLong()) throw UnsupportedStreamException(StreamProblem.LIVE)" errorLine2="                                          ~~~~~~~~~~~~~~~">
+        <location file="src/main/java/com/phlox/tvwebbrowser/service/downloads/stream/DashPlan.kt" />
+    </issue>
+    <issue id="UnsafeOptInUsageError" message="This declaration is opt-in and its usage should be marked with `@androidx.media3.common.util.UnstableApi` or `@OptIn(markerClass = androidx.media3.common.util.UnstableApi.class)`" errorLine1="            val init = representation.initializationUri?.let { uri -&gt;" errorLine2="                                      ~~~~~~~~~~~~~~~~~">
+        <location file="src/main/java/com/phlox/tvwebbrowser/service/downloads/stream/DashPlan.kt" />
+    </issue>
+    <issue id="UnsafeOptInUsageError" message="This declaration is opt-in and its usage should be marked with `@androidx.media3.common.util.UnstableApi` or `@OptIn(markerClass = androidx.media3.common.util.UnstableApi.class)`" errorLine1="            val init = representation.initializationUri?.let { uri -&gt;" errorLine2="                                                               ~~~">
+        <location file="src/main/java/com/phlox/tvwebbrowser/service/downloads/stream/DashPlan.kt" />
+    </issue>
+    <issue id="UnsafeOptInUsageError" message="This declaration is opt-in and its usage should be marked with `@androidx.media3.common.util.UnstableApi` or `@OptIn(markerClass = androidx.media3.common.util.UnstableApi.class)`" errorLine1="                inits += TrackPlan.Piece(uri.resolveUriString(base), uri.start, uri.length.takeIf { it != C.LENGTH_UNSET.toLong() })" errorLine2="                                             ~~~~~~~~~~~~~~~~">
+        <location file="src/main/java/com/phlox/tvwebbrowser/service/downloads/stream/DashPlan.kt" />
+    </issue>
+    <issue id="UnsafeOptInUsageError" message="This declaration is opt-in and its usage should be marked with `@androidx.media3.common.util.UnstableApi` or `@OptIn(markerClass = androidx.media3.common.util.UnstableApi.class)`" errorLine1="                inits += TrackPlan.Piece(uri.resolveUriString(base), uri.start, uri.length.takeIf { it != C.LENGTH_UNSET.toLong() })" errorLine2="                                                                         ~~~~~">
+        <location file="src/main/java/com/phlox/tvwebbrowser/service/downloads/stream/DashPlan.kt" />
+    </issue>
+    <issue id="UnsafeOptInUsageError" message="This declaration is opt-in and its usage should be marked with `@androidx.media3.common.util.UnstableApi` or `@OptIn(markerClass = androidx.media3.common.util.UnstableApi.class)`" errorLine1="                inits += TrackPlan.Piece(uri.resolveUriString(base), uri.start, uri.length.takeIf { it != C.LENGTH_UNSET.toLong() })" errorLine2="                                                                                    ~~~~~~">
+        <location file="src/main/java/com/phlox/tvwebbrowser/service/downloads/stream/DashPlan.kt" />
+    </issue>
+    <issue id="UnsafeOptInUsageError" message="This declaration is opt-in and its usage should be marked with `@androidx.media3.common.util.UnstableApi` or `@OptIn(markerClass = androidx.media3.common.util.UnstableApi.class)`" errorLine1="            val first = index.firstSegmentNum" errorLine2="                              ~~~~~~~~~~~~~~~">
+        <location file="src/main/java/com/phlox/tvwebbrowser/service/downloads/stream/DashPlan.kt" />
+    </issue>
+    <issue id="UnsafeOptInUsageError" message="This declaration is opt-in and its usage should be marked with `@androidx.media3.common.util.UnstableApi` or `@OptIn(markerClass = androidx.media3.common.util.UnstableApi.class)`" errorLine1="                val uri = index.getSegmentUrl(n)" errorLine2="                    ~~~">
+        <location file="src/main/java/com/phlox/tvwebbrowser/service/downloads/stream/DashPlan.kt" />
+    </issue>
+    <issue id="UnsafeOptInUsageError" message="This declaration is opt-in and its usage should be marked with `@androidx.media3.common.util.UnstableApi` or `@OptIn(markerClass = androidx.media3.common.util.UnstableApi.class)`" errorLine1="                val uri = index.getSegmentUrl(n)" errorLine2="                                ~~~~~~~~~~~~~">
+        <location file="src/main/java/com/phlox/tvwebbrowser/service/downloads/stream/DashPlan.kt" />
+    </issue>
+    <issue id="UnsafeOptInUsageError" message="This declaration is opt-in and its usage should be marked with `@androidx.media3.common.util.UnstableApi` or `@OptIn(markerClass = androidx.media3.common.util.UnstableApi.class)`" errorLine1="                val piece = TrackPlan.Piece(uri.resolveUriString(base), uri.start, uri.length.takeIf { it != C.LENGTH_UNSET.toLong() })" errorLine2="                                                ~~~~~~~~~~~~~~~~">
+        <location file="src/main/java/com/phlox/tvwebbrowser/service/downloads/stream/DashPlan.kt" />
+    </issue>
+    <issue id="UnsafeOptInUsageError" message="This declaration is opt-in and its usage should be marked with `@androidx.media3.common.util.UnstableApi` or `@OptIn(markerClass = androidx.media3.common.util.UnstableApi.class)`" errorLine1="                val piece = TrackPlan.Piece(uri.resolveUriString(base), uri.start, uri.length.takeIf { it != C.LENGTH_UNSET.toLong() })" errorLine2="                                                                            ~~~~~">
+        <location file="src/main/java/com/phlox/tvwebbrowser/service/downloads/stream/DashPlan.kt" />
+    </issue>
+    <issue id="UnsafeOptInUsageError" message="This declaration is opt-in and its usage should be marked with `@androidx.media3.common.util.UnstableApi` or `@OptIn(markerClass = androidx.media3.common.util.UnstableApi.class)`" errorLine1="                val piece = TrackPlan.Piece(uri.resolveUriString(base), uri.start, uri.length.takeIf { it != C.LENGTH_UNSET.toLong() })" errorLine2="                                                                                       ~~~~~~">
+        <location file="src/main/java/com/phlox/tvwebbrowser/service/downloads/stream/DashPlan.kt" />
+    </issue>
+    <issue id="UnsafeOptInUsageError" message="This declaration is opt-in and its usage should be marked with `@androidx.media3.common.util.UnstableApi` or `@OptIn(markerClass = androidx.media3.common.util.UnstableApi.class)`" errorLine1="                segments += TrackPlan.Segment(segments.size, piece, init, part, periodStartUs + index.getTimeUs(n)," errorLine2="                                                                                                      ~~~~~~~~~">
+        <location file="src/main/java/com/phlox/tvwebbrowser/service/downloads/stream/DashPlan.kt" />
+    </issue>
+    <issue id="UnsafeOptInUsageError" message="This declaration is opt-in and its usage should be marked with `@androidx.media3.common.util.UnstableApi` or `@OptIn(markerClass = androidx.media3.common.util.UnstableApi.class)`" errorLine1="                    index.getDurationUs(n, periodDurationUs))" errorLine2="                          ~~~~~~~~~~~~~">
+        <location file="src/main/java/com/phlox/tvwebbrowser/service/downloads/stream/DashPlan.kt" />
+    </issue>
+    <issue id="UnsafeOptInUsageError" message="This declaration is opt-in and its usage should be marked with `@androidx.media3.common.util.UnstableApi` or `@OptIn(markerClass = androidx.media3.common.util.UnstableApi.class)`">
+        <location file="src/main/java/com/phlox/tvwebbrowser/service/downloads/stream/HlsPlan.kt" />
+    </issue>
+    <issue id="UnsafeOptInUsageError" message="This declaration is opt-in and its usage should be marked with `@androidx.media3.common.util.UnstableApi` or `@OptIn(markerClass = androidx.media3.common.util.UnstableApi.class)`" errorLine1="        val playlist = HlsPlaylistParser().parse(Uri.parse(url), ByteArrayInputStream(text.toByteArray()))" errorLine2="            ~~~~~~~~">
+        <location file="src/main/java/com/phlox/tvwebbrowser/service/downloads/stream/HlsPlan.kt" />
+    </issue>
+    <issue id="UnsafeOptInUsageError" message="This declaration is opt-in and its usage should be marked with `@androidx.media3.common.util.UnstableApi` or `@OptIn(markerClass = androidx.media3.common.util.UnstableApi.class)`" errorLine1="        val playlist = HlsPlaylistParser().parse(Uri.parse(url), ByteArrayInputStream(text.toByteArray()))" errorLine2="                       ~~~~~~~~~~~~~~~~~">
+        <location file="src/main/java/com/phlox/tvwebbrowser/service/downloads/stream/HlsPlan.kt" />
+    </issue>
+    <issue id="UnsafeOptInUsageError" message="This declaration is opt-in and its usage should be marked with `@androidx.media3.common.util.UnstableApi` or `@OptIn(markerClass = androidx.media3.common.util.UnstableApi.class)`" errorLine1="        val playlist = HlsPlaylistParser().parse(Uri.parse(url), ByteArrayInputStream(text.toByteArray()))" errorLine2="                                           ~~~~~">
+        <location file="src/main/java/com/phlox/tvwebbrowser/service/downloads/stream/HlsPlan.kt" />
+    </issue>
+    <issue id="UnsafeOptInUsageError" message="This declaration is opt-in and its usage should be marked with `@androidx.media3.common.util.UnstableApi` or `@OptIn(markerClass = androidx.media3.common.util.UnstableApi.class)`" errorLine1="        if (playlist is HlsMultivariantPlaylist) throw UnsupportedStreamException(StreamProblem.NOT_MEDIA)" errorLine2="                        ~~~~~~~~~~~~~~~~~~~~~~~">
+        <location file="src/main/java/com/phlox/tvwebbrowser/service/downloads/stream/HlsPlan.kt" />
+    </issue>
+    <issue id="UnsafeOptInUsageError" message="This declaration is opt-in and its usage should be marked with `@androidx.media3.common.util.UnstableApi` or `@OptIn(markerClass = androidx.media3.common.util.UnstableApi.class)`" errorLine1="        return of(playlist as HlsMediaPlaylist, name)" errorLine2="                              ~~~~~~~~~~~~~~~~">
+        <location file="src/main/java/com/phlox/tvwebbrowser/service/downloads/stream/HlsPlan.kt" />
+    </issue>
+    <issue id="UnsafeOptInUsageError" message="This declaration is opt-in and its usage should be marked with `@androidx.media3.common.util.UnstableApi` or `@OptIn(markerClass = androidx.media3.common.util.UnstableApi.class)`" errorLine1="    fun of(playlist: HlsMediaPlaylist, name: String = &quot;v&quot;): TrackPlan {" errorLine2="                     ~~~~~~~~~~~~~~~~">
+        <location file="src/main/java/com/phlox/tvwebbrowser/service/downloads/stream/HlsPlan.kt" />
+    </issue>
+    <issue id="UnsafeOptInUsageError" message="This declaration is opt-in and its usage should be marked with `@androidx.media3.common.util.UnstableApi` or `@OptIn(markerClass = androidx.media3.common.util.UnstableApi.class)`" errorLine1="        if (!playlist.hasEndTag &amp;&amp; playlist.playlistType != HlsMediaPlaylist.PLAYLIST_TYPE_VOD) {" errorLine2="                      ~~~~~~~~~">
+        <location file="src/main/java/com/phlox/tvwebbrowser/service/downloads/stream/HlsPlan.kt" />
+    </issue>
+    <issue id="UnsafeOptInUsageError" message="This declaration is opt-in and its usage should be marked with `@androidx.media3.common.util.UnstableApi` or `@OptIn(markerClass = androidx.media3.common.util.UnstableApi.class)`" errorLine1="        if (!playlist.hasEndTag &amp;&amp; playlist.playlistType != HlsMediaPlaylist.PLAYLIST_TYPE_VOD) {" errorLine2="                                            ~~~~~~~~~~~~">
+        <location file="src/main/java/com/phlox/tvwebbrowser/service/downloads/stream/HlsPlan.kt" />
+    </issue>
+    <issue id="UnsafeOptInUsageError" message="This declaration is opt-in and its usage should be marked with `@androidx.media3.common.util.UnstableApi` or `@OptIn(markerClass = androidx.media3.common.util.UnstableApi.class)`" errorLine1="        if (!playlist.hasEndTag &amp;&amp; playlist.playlistType != HlsMediaPlaylist.PLAYLIST_TYPE_VOD) {" errorLine2="                                                                             ~~~~~~~~~~~~~~~~~">
+        <location file="src/main/java/com/phlox/tvwebbrowser/service/downloads/stream/HlsPlan.kt" />
+    </issue>
+    <issue id="UnsafeOptInUsageError" message="This declaration is opt-in and its usage should be marked with `@androidx.media3.common.util.UnstableApi` or `@OptIn(markerClass = androidx.media3.common.util.UnstableApi.class)`" errorLine1="        if (playlist.protectionSchemes != null || playlist.segments.any { it.drmInitData != null }) {" errorLine2="                     ~~~~~~~~~~~~~~~~~">
+        <location file="src/main/java/com/phlox/tvwebbrowser/service/downloads/stream/HlsPlan.kt" />
+    </issue>
+    <issue id="UnsafeOptInUsageError" message="This declaration is opt-in and its usage should be marked with `@androidx.media3.common.util.UnstableApi` or `@OptIn(markerClass = androidx.media3.common.util.UnstableApi.class)`" errorLine1="        if (playlist.protectionSchemes != null || playlist.segments.any { it.drmInitData != null }) {" errorLine2="                                                           ~~~~~~~~">
+        <location file="src/main/java/com/phlox/tvwebbrowser/service/downloads/stream/HlsPlan.kt" />
+    </issue>
+    <issue id="UnsafeOptInUsageError" message="This declaration is opt-in and its usage should be marked with `@androidx.media3.common.util.UnstableApi` or `@OptIn(markerClass = androidx.media3.common.util.UnstableApi.class)`" errorLine1="        if (playlist.protectionSchemes != null || playlist.segments.any { it.drmInitData != null }) {" errorLine2="                                                                             ~~~~~~~~~~~">
+        <location file="src/main/java/com/phlox/tvwebbrowser/service/downloads/stream/HlsPlan.kt" />
+    </issue>
+    <issue id="UnsafeOptInUsageError" message="This declaration is opt-in and its usage should be marked with `@androidx.media3.common.util.UnstableApi` or `@OptIn(markerClass = androidx.media3.common.util.UnstableApi.class)`" errorLine1="        val base = playlist.baseUri" errorLine2="                            ~~~~~~~">
+        <location file="src/main/java/com/phlox/tvwebbrowser/service/downloads/stream/HlsPlan.kt" />
+    </issue>
+    <issue id="UnsafeOptInUsageError" message="This declaration is opt-in and its usage should be marked with `@androidx.media3.common.util.UnstableApi` or `@OptIn(markerClass = androidx.media3.common.util.UnstableApi.class)`" errorLine1="        playlist.segments.forEachIndexed { i, segment -&gt;" errorLine2="                 ~~~~~~~~">
+        <location file="src/main/java/com/phlox/tvwebbrowser/service/downloads/stream/HlsPlan.kt" />
+    </issue>
+    <issue id="UnsafeOptInUsageError" message="This declaration is opt-in and its usage should be marked with `@androidx.media3.common.util.UnstableApi` or `@OptIn(markerClass = androidx.media3.common.util.UnstableApi.class)`" errorLine1="        playlist.segments.forEachIndexed { i, segment -&gt;" errorLine2="                                              ~~~~~~~">
+        <location file="src/main/java/com/phlox/tvwebbrowser/service/downloads/stream/HlsPlan.kt" />
+    </issue>
+    <issue id="UnsafeOptInUsageError" message="This declaration is opt-in and its usage should be marked with `@androidx.media3.common.util.UnstableApi` or `@OptIn(markerClass = androidx.media3.common.util.UnstableApi.class)`" errorLine1="            if (segment.hasGapTag) return@forEachIndexed" errorLine2="                        ~~~~~~~~~">
+        <location file="src/main/java/com/phlox/tvwebbrowser/service/downloads/stream/HlsPlan.kt" />
+    </issue>
+    <issue id="UnsafeOptInUsageError" message="This declaration is opt-in and its usage should be marked with `@androidx.media3.common.util.UnstableApi` or `@OptIn(markerClass = androidx.media3.common.util.UnstableApi.class)`" errorLine1="            val mediaSequence = playlist.mediaSequence + i" errorLine2="                                         ~~~~~~~~~~~~~">
+        <location file="src/main/java/com/phlox/tvwebbrowser/service/downloads/stream/HlsPlan.kt" />
+    </issue>
+    <issue id="UnsafeOptInUsageError" message="This declaration is opt-in and its usage should be marked with `@androidx.media3.common.util.UnstableApi` or `@OptIn(markerClass = androidx.media3.common.util.UnstableApi.class)`" errorLine1="            val init = segment.initializationSegment?.let { initSegment -&gt;" errorLine2="                               ~~~~~~~~~~~~~~~~~~~~~">
+        <location file="src/main/java/com/phlox/tvwebbrowser/service/downloads/stream/HlsPlan.kt" />
+    </issue>
+    <issue id="UnsafeOptInUsageError" message="This declaration is opt-in and its usage should be marked with `@androidx.media3.common.util.UnstableApi` or `@OptIn(markerClass = androidx.media3.common.util.UnstableApi.class)`" errorLine1="            val init = segment.initializationSegment?.let { initSegment -&gt;" errorLine2="                                                            ~~~~~~~~~~~">
+        <location file="src/main/java/com/phlox/tvwebbrowser/service/downloads/stream/HlsPlan.kt" />
+    </issue>
+    <issue id="UnsafeOptInUsageError" message="This declaration is opt-in and its usage should be marked with `@androidx.media3.common.util.UnstableApi` or `@OptIn(markerClass = androidx.media3.common.util.UnstableApi.class)`" errorLine1="                playlist.discontinuitySequence + segment.relativeDiscontinuitySequence," errorLine2="                         ~~~~~~~~~~~~~~~~~~~~~">
+        <location file="src/main/java/com/phlox/tvwebbrowser/service/downloads/stream/HlsPlan.kt" />
+    </issue>
+    <issue id="UnsafeOptInUsageError" message="This declaration is opt-in and its usage should be marked with `@androidx.media3.common.util.UnstableApi` or `@OptIn(markerClass = androidx.media3.common.util.UnstableApi.class)`" errorLine1="                playlist.discontinuitySequence + segment.relativeDiscontinuitySequence," errorLine2="                                                         ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~">
+        <location file="src/main/java/com/phlox/tvwebbrowser/service/downloads/stream/HlsPlan.kt" />
+    </issue>
+    <issue id="UnsafeOptInUsageError" message="This declaration is opt-in and its usage should be marked with `@androidx.media3.common.util.UnstableApi` or `@OptIn(markerClass = androidx.media3.common.util.UnstableApi.class)`" errorLine1="                segment.relativeStartTimeUs, segment.durationUs)" errorLine2="                        ~~~~~~~~~~~~~~~~~~~">
+        <location file="src/main/java/com/phlox/tvwebbrowser/service/downloads/stream/HlsPlan.kt" />
+    </issue>
+    <issue id="UnsafeOptInUsageError" message="This declaration is opt-in and its usage should be marked with `@androidx.media3.common.util.UnstableApi` or `@OptIn(markerClass = androidx.media3.common.util.UnstableApi.class)`" errorLine1="                segment.relativeStartTimeUs, segment.durationUs)" errorLine2="                                                     ~~~~~~~~~~">
+        <location file="src/main/java/com/phlox/tvwebbrowser/service/downloads/stream/HlsPlan.kt" />
+    </issue>
+    <issue id="UnsafeOptInUsageError" message="This declaration is opt-in and its usage should be marked with `@androidx.media3.common.util.UnstableApi` or `@OptIn(markerClass = androidx.media3.common.util.UnstableApi.class)`" errorLine1="        return TrackPlan(name, segments, inits, playlist.durationUs)" errorLine2="                                                         ~~~~~~~~~~">
+        <location file="src/main/java/com/phlox/tvwebbrowser/service/downloads/stream/HlsPlan.kt" />
+    </issue>
+    <issue id="UnsafeOptInUsageError" message="This declaration is opt-in and its usage should be marked with `@androidx.media3.common.util.UnstableApi` or `@OptIn(markerClass = androidx.media3.common.util.UnstableApi.class)`" errorLine1="    private fun pieceOf(base: String, segment: HlsMediaPlaylist.Segment, mediaSequence: Long): TrackPlan.Piece {" errorLine2="                                               ~~~~~~~~~~~~~~~~~~~~~~~~">
+        <location file="src/main/java/com/phlox/tvwebbrowser/service/downloads/stream/HlsPlan.kt" />
+    </issue>
+    <issue id="UnsafeOptInUsageError" message="This declaration is opt-in and its usage should be marked with `@androidx.media3.common.util.UnstableApi` or `@OptIn(markerClass = androidx.media3.common.util.UnstableApi.class)`" errorLine1="        val key = segment.fullSegmentEncryptionKeyUri?.let {" errorLine2="                          ~~~~~~~~~~~~~~~~~~~~~~~~~~~">
+        <location file="src/main/java/com/phlox/tvwebbrowser/service/downloads/stream/HlsPlan.kt" />
+    </issue>
+    <issue id="UnsafeOptInUsageError" message="This declaration is opt-in and its usage should be marked with `@androidx.media3.common.util.UnstableApi` or `@OptIn(markerClass = androidx.media3.common.util.UnstableApi.class)`" errorLine1="            TrackPlan.Key(UriUtil.resolve(base, it), ivOf(segment.encryptionIV, mediaSequence))" errorLine2="                                  ~~~~~~~">
+        <location file="src/main/java/com/phlox/tvwebbrowser/service/downloads/stream/HlsPlan.kt" />
+    </issue>
+    <issue id="UnsafeOptInUsageError" message="This declaration is opt-in and its usage should be marked with `@androidx.media3.common.util.UnstableApi` or `@OptIn(markerClass = androidx.media3.common.util.UnstableApi.class)`" errorLine1="            TrackPlan.Key(UriUtil.resolve(base, it), ivOf(segment.encryptionIV, mediaSequence))" errorLine2="                                                                  ~~~~~~~~~~~~">
+        <location file="src/main/java/com/phlox/tvwebbrowser/service/downloads/stream/HlsPlan.kt" />
+    </issue>
+    <issue id="UnsafeOptInUsageError" message="This declaration is opt-in and its usage should be marked with `@androidx.media3.common.util.UnstableApi` or `@OptIn(markerClass = androidx.media3.common.util.UnstableApi.class)`" errorLine1="        val length = segment.byteRangeLength.takeIf { it != C.LENGTH_UNSET.toLong() }" errorLine2="                             ~~~~~~~~~~~~~~~">
+        <location file="src/main/java/com/phlox/tvwebbrowser/service/downloads/stream/HlsPlan.kt" />
+    </issue>
+    <issue id="UnsafeOptInUsageError" message="This declaration is opt-in and its usage should be marked with `@androidx.media3.common.util.UnstableApi` or `@OptIn(markerClass = androidx.media3.common.util.UnstableApi.class)`" errorLine1="        return TrackPlan.Piece(UriUtil.resolve(base, segment.url), if (length != null) segment.byteRangeOffset else 0, length, key)" errorLine2="                                       ~~~~~~~">
+        <location file="src/main/java/com/phlox/tvwebbrowser/service/downloads/stream/HlsPlan.kt" />
+    </issue>
+    <issue id="UnsafeOptInUsageError" message="This declaration is opt-in and its usage should be marked with `@androidx.media3.common.util.UnstableApi` or `@OptIn(markerClass = androidx.media3.common.util.UnstableApi.class)`" errorLine1="        return TrackPlan.Piece(UriUtil.resolve(base, segment.url), if (length != null) segment.byteRangeOffset else 0, length, key)" errorLine2="                                                             ~~~">
+        <location file="src/main/java/com/phlox/tvwebbrowser/service/downloads/stream/HlsPlan.kt" />
+    </issue>
+    <issue id="UnsafeOptInUsageError" message="This declaration is opt-in and its usage should be marked with `@androidx.media3.common.util.UnstableApi` or `@OptIn(markerClass = androidx.media3.common.util.UnstableApi.class)`" errorLine1="        return TrackPlan.Piece(UriUtil.resolve(base, segment.url), if (length != null) segment.byteRangeOffset else 0, length, key)" errorLine2="                                                                                               ~~~~~~~~~~~~~~~">
+        <location file="src/main/java/com/phlox/tvwebbrowser/service/downloads/stream/HlsPlan.kt" />
+    </issue>
+    <issue id="UnsafeOptInUsageError" message="This declaration is opt-in and its usage should be marked with `@androidx.media3.common.util.UnstableApi` or `@OptIn(markerClass = androidx.media3.common.util.UnstableApi.class)`" errorLine1="            .setAllowCrossProtocolRedirects(true)" errorLine2="             ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~">
+        <location file="src/main/java/com/phlox/tvwebbrowser/player/NativePlayer.kt" />
+    </issue>
+    <issue id="UnsafeOptInUsageError" message="This declaration is opt-in and its usage should be marked with `@androidx.media3.common.util.UnstableApi` or `@OptIn(markerClass = androidx.media3.common.util.UnstableApi.class)`" errorLine1="            .setDefaultRequestProperties(headers - USER_AGENT)" errorLine2="             ~~~~~~~~~~~~~~~~~~~~~~~~~~~">
+        <location file="src/main/java/com/phlox/tvwebbrowser/player/NativePlayer.kt" />
+    </issue>
+    <issue id="UnsafeOptInUsageError" message="This declaration is opt-in and its usage should be marked with `@androidx.media3.common.util.UnstableApi` or `@OptIn(markerClass = androidx.media3.common.util.UnstableApi.class)`" errorLine1="            .setMediaSourceFactory(DefaultMediaSourceFactory(DefaultDataSource.Factory(context, http)))" errorLine2="                                   ~~~~~~~~~~~~~~~~~~~~~~~~~">
+        <location file="src/main/java/com/phlox/tvwebbrowser/player/NativePlayer.kt" />
+    </issue>
+    <issue id="UnsafeOptInUsageError" message="This declaration is opt-in and its usage should be marked with `@androidx.media3.common.util.UnstableApi` or `@OptIn(markerClass = androidx.media3.common.util.UnstableApi.class)`" errorLine1="        if (ownFrameRate) player.videoChangeFrameRateStrategy = C.VIDEO_CHANGE_FRAME_RATE_STRATEGY_OFF" errorLine2="                          ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~">
+        <location file="src/main/java/com/phlox/tvwebbrowser/player/NativePlayer.kt" />
+    </issue>
+    <issue id="UnsafeOptInUsageError" message="This declaration is opt-in and its usage should be marked with `@androidx.media3.common.util.UnstableApi` or `@OptIn(markerClass = androidx.media3.common.util.UnstableApi.class)`" errorLine1="        if (ownFrameRate) player.videoChangeFrameRateStrategy = C.VIDEO_CHANGE_FRAME_RATE_STRATEGY_OFF" errorLine2="                                 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~">
+        <location file="src/main/java/com/phlox/tvwebbrowser/player/NativePlayer.kt" />
+    </issue>
+    <issue id="UnsafeOptInUsageError" message="This declaration is opt-in and its usage should be marked with `@androidx.media3.common.util.UnstableApi` or `@OptIn(markerClass = androidx.media3.common.util.UnstableApi.class)`" errorLine1="        if (ownFrameRate) player.videoChangeFrameRateStrategy = C.VIDEO_CHANGE_FRAME_RATE_STRATEGY_OFF" errorLine2="                                                                  ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~">
+        <location file="src/main/java/com/phlox/tvwebbrowser/player/NativePlayer.kt" />
+    </issue>
+    <issue id="UnsafeOptInUsageError" message="This declaration is opt-in and its usage should be marked with `@androidx.media3.common.util.UnstableApi` or `@OptIn(markerClass = androidx.media3.common.util.UnstableApi.class)`" errorLine1="                .setOverrideForType(TrackSelectionOverride(choice.group, (0 until choice.group.length).toList()))" errorLine2="                                                                                               ~~~~~~">
+        <location file="src/main/java/com/phlox/tvwebbrowser/player/NativePlayer.kt" />
+    </issue>
+    <issue id="UnsafeOptInUsageError" message="This declaration is opt-in and its usage should be marked with `@androidx.media3.common.util.UnstableApi` or `@OptIn(markerClass = androidx.media3.common.util.UnstableApi.class)`" errorLine1="            frameRate = (player as? ExoPlayer)?.videoFormat?.frameRate?.takeIf { it &gt; 0 }," errorLine2="                                                ~~~~~~~~~~~">
+        <location file="src/main/java/com/phlox/tvwebbrowser/player/NativePlayer.kt" />
+    </issue>
+    <issue id="UnsafeOptInUsageError" message="This declaration is opt-in and its usage should be marked with `@androidx.media3.common.util.UnstableApi` or `@OptIn(markerClass = androidx.media3.common.util.UnstableApi.class)`" errorLine1="            videoHeight = (player as? ExoPlayer)?.videoFormat?.height?.takeIf { it &gt; 0 }," errorLine2="                                                  ~~~~~~~~~~~">
+        <location file="src/main/java/com/phlox/tvwebbrowser/player/NativePlayer.kt" />
+    </issue>
+    <issue id="UnsafeOptInUsageError" message="This declaration is opt-in and its usage should be marked with `@androidx.media3.common.util.UnstableApi` or `@OptIn(markerClass = androidx.media3.common.util.UnstableApi.class)`" errorLine1="        if (vb.vPlayer.videoSurfaceView?.getGlobalVisibleRect(bounds) == true &amp;&amp; !bounds.isEmpty) {" errorLine2="                       ~~~~~~~~~~~~~~~~">
+        <location file="src/main/java/com/phlox/tvwebbrowser/activity/PictureInPictureActivity.kt" />
+    </issue>
+    <issue id="UnsafeOptInUsageError" message="This declaration is opt-in and its usage should be marked with `@androidx.media3.common.util.UnstableApi` or `@OptIn(markerClass = androidx.media3.common.util.UnstableApi.class)`" errorLine1="        (vb.vPlayer.videoSurfaceView as? SurfaceView)?.setZOrderMediaOverlay(true)" errorLine2="                    ~~~~~~~~~~~~~~~~">
+        <location file="src/main/java/com/phlox/tvwebbrowser/activity/main/view/PlayerScreenView.kt" />
+    </issue>
+    <issue id="UnsafeOptInUsageError" message="This declaration is opt-in and its usage should be marked with `@androidx.media3.common.util.UnstableApi` or `@OptIn(markerClass = androidx.media3.common.util.UnstableApi.class)`" errorLine1="        vb.vPlayer.setShutterBackgroundColor(ground)" errorLine2="                   ~~~~~~~~~~~~~~~~~~~~~~~~~">
+        <location file="src/main/java/com/phlox/tvwebbrowser/activity/main/view/PlayerScreenView.kt" />
+    </issue>
+    <issue id="UnsafeOptInUsageError" message="This declaration is opt-in and its usage should be marked with `@androidx.media3.common.util.UnstableApi` or `@OptIn(markerClass = androidx.media3.common.util.UnstableApi.class)`" errorLine1="            .thenByDescending { it.first.getTrackFormat(it.second).bitrate })" errorLine2="                                                                   ~~~~~~~">
+        <location file="src/main/java/com/phlox/tvwebbrowser/player/PlayerTracks.kt" />
+    </issue>
+    <issue id="UnsafeOptInUsageError" message="This declaration is opt-in and its usage should be marked with `@androidx.media3.common.util.UnstableApi` or `@OptIn(markerClass = androidx.media3.common.util.UnstableApi.class)`" errorLine1="        val name = if (format.height &gt; 0) &quot;${format.height}p&quot; else if (format.bitrate &gt; 0) mbps(format.bitrate) else &quot;?&quot;" errorLine2="                                                                              ~~~~~~~">
+        <location file="src/main/java/com/phlox/tvwebbrowser/player/PlayerTracks.kt" />
+    </issue>
+    <issue id="UnsafeOptInUsageError" message="This declaration is opt-in and its usage should be marked with `@androidx.media3.common.util.UnstableApi` or `@OptIn(markerClass = androidx.media3.common.util.UnstableApi.class)`" errorLine1="        val name = if (format.height &gt; 0) &quot;${format.height}p&quot; else if (format.bitrate &gt; 0) mbps(format.bitrate) else &quot;?&quot;" errorLine2="                                                                                                       ~~~~~~~">
+        <location file="src/main/java/com/phlox/tvwebbrowser/player/PlayerTracks.kt" />
+    </issue>
+    <issue id="UnsafeOptInUsageError" message="This declaration is opt-in and its usage should be marked with `@androidx.media3.common.util.UnstableApi` or `@OptIn(markerClass = androidx.media3.common.util.UnstableApi.class)`" errorLine1="        return if (withBitrate &amp;&amp; format.height &gt; 0 &amp;&amp; format.bitrate &gt; 0) &quot;$name · ${mbps(format.bitrate)}&quot; else name" errorLine2="                                                              ~~~~~~~">
+        <location file="src/main/java/com/phlox/tvwebbrowser/player/PlayerTracks.kt" />
+    </issue>
+    <issue id="UnsafeOptInUsageError" message="This declaration is opt-in and its usage should be marked with `@androidx.media3.common.util.UnstableApi` or `@OptIn(markerClass = androidx.media3.common.util.UnstableApi.class)`" errorLine1="        return if (withBitrate &amp;&amp; format.height &gt; 0 &amp;&amp; format.bitrate &gt; 0) &quot;$name · ${mbps(format.bitrate)}&quot; else name" errorLine2="                                                                                                  ~~~~~~~">
+        <location file="src/main/java/com/phlox/tvwebbrowser/player/PlayerTracks.kt" />
+    </issue>
+    <issue id="UnsafeOptInUsageError" message="This declaration is opt-in and its usage should be marked with `@androidx.media3.common.util.UnstableApi` or `@OptIn(markerClass = androidx.media3.common.util.UnstableApi.class)`">
+        <location file="src/main/java/com/phlox/tvwebbrowser/browser/StreamDownloads.kt" />
+    </issue>
+    <issue id="UnsafeOptInUsageError" message="This declaration is opt-in and its usage should be marked with `@androidx.media3.common.util.UnstableApi` or `@OptIn(markerClass = androidx.media3.common.util.UnstableApi.class)`">
+        <location file="src/main/java/com/phlox/tvwebbrowser/browser/StreamDownloads.kt" />
+    </issue>
+    <issue id="UnsafeOptInUsageError" message="This declaration is opt-in and its usage should be marked with `@androidx.media3.common.util.UnstableApi` or `@OptIn(markerClass = androidx.media3.common.util.UnstableApi.class)`">
+        <location file="src/main/java/com/phlox/tvwebbrowser/browser/StreamDownloads.kt" />
+    </issue>
+    <issue id="UnsafeOptInUsageError" message="This declaration is opt-in and its usage should be marked with `@androidx.media3.common.util.UnstableApi` or `@OptIn(markerClass = androidx.media3.common.util.UnstableApi.class)`">
+        <location file="src/main/java/com/phlox/tvwebbrowser/browser/StreamDownloads.kt" />
+    </issue>
+    <issue id="UnsafeOptInUsageError" message="This declaration is opt-in and its usage should be marked with `@androidx.media3.common.util.UnstableApi` or `@OptIn(markerClass = androidx.media3.common.util.UnstableApi.class)`">
+        <location file="src/main/java/com/phlox/tvwebbrowser/browser/StreamDownloads.kt" />
+    </issue>
+    <issue id="UnsafeOptInUsageError" message="This declaration is opt-in and its usage should be marked with `@androidx.media3.common.util.UnstableApi` or `@OptIn(markerClass = androidx.media3.common.util.UnstableApi.class)`">
+        <location file="src/main/java/com/phlox/tvwebbrowser/browser/StreamDownloads.kt" />
+    </issue>
+    <issue id="UnsafeOptInUsageError" message="This declaration is opt-in and its usage should be marked with `@androidx.media3.common.util.UnstableApi` or `@OptIn(markerClass = androidx.media3.common.util.UnstableApi.class)`">
+        <location file="src/main/java/com/phlox/tvwebbrowser/browser/StreamDownloads.kt" />
+    </issue>
+    <issue id="UnsafeOptInUsageError" message="This declaration is opt-in and its usage should be marked with `@androidx.media3.common.util.UnstableApi` or `@OptIn(markerClass = androidx.media3.common.util.UnstableApi.class)`">
+        <location file="src/main/java/com/phlox/tvwebbrowser/browser/StreamDownloads.kt" />
+    </issue>
+    <issue id="UnsafeOptInUsageError" message="This declaration is opt-in and its usage should be marked with `@androidx.media3.common.util.UnstableApi` or `@OptIn(markerClass = androidx.media3.common.util.UnstableApi.class)`">
+        <location file="src/main/java/com/phlox/tvwebbrowser/browser/StreamDownloads.kt" />
+    </issue>
+    <issue id="UnsafeOptInUsageError" message="This declaration is opt-in and its usage should be marked with `@androidx.media3.common.util.UnstableApi` or `@OptIn(markerClass = androidx.media3.common.util.UnstableApi.class)`">
+        <location file="src/main/java/com/phlox/tvwebbrowser/browser/StreamDownloads.kt" />
+    </issue>
+    <issue id="UnsafeOptInUsageError" message="This declaration is opt-in and its usage should be marked with `@androidx.media3.common.util.UnstableApi` or `@OptIn(markerClass = androidx.media3.common.util.UnstableApi.class)`">
+        <location file="src/main/java/com/phlox/tvwebbrowser/browser/StreamDownloads.kt" />
+    </issue>
+    <issue id="UnsafeOptInUsageError" message="This declaration is opt-in and its usage should be marked with `@androidx.media3.common.util.UnstableApi` or `@OptIn(markerClass = androidx.media3.common.util.UnstableApi.class)`">
+        <location file="src/main/java/com/phlox/tvwebbrowser/browser/StreamDownloads.kt" />
+    </issue>
+    <issue id="UnsafeOptInUsageError" message="This declaration is opt-in and its usage should be marked with `@androidx.media3.common.util.UnstableApi` or `@OptIn(markerClass = androidx.media3.common.util.UnstableApi.class)`">
+        <location file="src/main/java/com/phlox/tvwebbrowser/browser/StreamDownloads.kt" />
+    </issue>
+    <issue id="UnsafeOptInUsageError" message="This declaration is opt-in and its usage should be marked with `@androidx.media3.common.util.UnstableApi` or `@OptIn(markerClass = androidx.media3.common.util.UnstableApi.class)`">
+        <location file="src/main/java/com/phlox/tvwebbrowser/browser/StreamDownloads.kt" />
+    </issue>
+    <issue id="UnsafeOptInUsageError" message="This declaration is opt-in and its usage should be marked with `@androidx.media3.common.util.UnstableApi` or `@OptIn(markerClass = androidx.media3.common.util.UnstableApi.class)`" errorLine1="            when (val playlist = HlsPlaylistParser().parse(Uri.parse(video.url), ByteArrayInputStream(text.toByteArray()))) {" errorLine2="                      ~~~~~~~~">
+        <location file="src/main/java/com/phlox/tvwebbrowser/browser/StreamDownloads.kt" />
+    </issue>
+    <issue id="UnsafeOptInUsageError" message="This declaration is opt-in and its usage should be marked with `@androidx.media3.common.util.UnstableApi` or `@OptIn(markerClass = androidx.media3.common.util.UnstableApi.class)`" errorLine1="            when (val playlist = HlsPlaylistParser().parse(Uri.parse(video.url), ByteArrayInputStream(text.toByteArray()))) {" errorLine2="                                 ~~~~~~~~~~~~~~~~~">
+        <location file="src/main/java/com/phlox/tvwebbrowser/browser/StreamDownloads.kt" />
+    </issue>
+    <issue id="UnsafeOptInUsageError" message="This declaration is opt-in and its usage should be marked with `@androidx.media3.common.util.UnstableApi` or `@OptIn(markerClass = androidx.media3.common.util.UnstableApi.class)`" errorLine1="            when (val playlist = HlsPlaylistParser().parse(Uri.parse(video.url), ByteArrayInputStream(text.toByteArray()))) {" errorLine2="                                                     ~~~~~">
+        <location file="src/main/java/com/phlox/tvwebbrowser/browser/StreamDownloads.kt" />
+    </issue>
+    <issue id="UnsafeOptInUsageError" message="This declaration is opt-in and its usage should be marked with `@androidx.media3.common.util.UnstableApi` or `@OptIn(markerClass = androidx.media3.common.util.UnstableApi.class)`" errorLine1="                is HlsMultivariantPlaylist -&gt; multivariant(playlist, headers)" errorLine2="                   ~~~~~~~~~~~~~~~~~~~~~~~">
+        <location file="src/main/java/com/phlox/tvwebbrowser/browser/StreamDownloads.kt" />
+    </issue>
+    <issue id="UnsafeOptInUsageError" message="This declaration is opt-in and its usage should be marked with `@androidx.media3.common.util.UnstableApi` or `@OptIn(markerClass = androidx.media3.common.util.UnstableApi.class)`" errorLine1="                is HlsMediaPlaylist -&gt; {" errorLine2="                   ~~~~~~~~~~~~~~~~">
+        <location file="src/main/java/com/phlox/tvwebbrowser/browser/StreamDownloads.kt" />
+    </issue>
+    <issue id="UnsafeOptInUsageError" message="This declaration is opt-in and its usage should be marked with `@androidx.media3.common.util.UnstableApi` or `@OptIn(markerClass = androidx.media3.common.util.UnstableApi.class)`" errorLine1="        } catch (e: androidx.media3.common.ParserException) {" errorLine2="                    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~">
+        <location file="src/main/java/com/phlox/tvwebbrowser/browser/StreamDownloads.kt" />
+    </issue>
+    <issue id="UnsafeOptInUsageError" message="This declaration is opt-in and its usage should be marked with `@androidx.media3.common.util.UnstableApi` or `@OptIn(markerClass = androidx.media3.common.util.UnstableApi.class)`" errorLine1="    private fun multivariant(playlist: HlsMultivariantPlaylist, headers: Map&lt;String, String&gt;): Result {" errorLine2="                                       ~~~~~~~~~~~~~~~~~~~~~~~">
+        <location file="src/main/java/com/phlox/tvwebbrowser/browser/StreamDownloads.kt" />
+    </issue>
+    <issue id="UnsafeOptInUsageError" message="This declaration is opt-in and its usage should be marked with `@androidx.media3.common.util.UnstableApi` or `@OptIn(markerClass = androidx.media3.common.util.UnstableApi.class)`" errorLine1="        if (playlist.sessionKeyDrmInitData.isNotEmpty()) return Result.Refused(Download.Error.PROTECTED)" errorLine2="                     ~~~~~~~~~~~~~~~~~~~~~">
+        <location file="src/main/java/com/phlox/tvwebbrowser/browser/StreamDownloads.kt" />
+    </issue>
+    <issue id="UnsafeOptInUsageError" message="This declaration is opt-in and its usage should be marked with `@androidx.media3.common.util.UnstableApi` or `@OptIn(markerClass = androidx.media3.common.util.UnstableApi.class)`" errorLine1="        val variants = playlist.variants" errorLine2="                                ~~~~~~~~">
+        <location file="src/main/java/com/phlox/tvwebbrowser/browser/StreamDownloads.kt" />
+    </issue>
+    <issue id="UnsafeOptInUsageError" message="This declaration is opt-in and its usage should be marked with `@androidx.media3.common.util.UnstableApi` or `@OptIn(markerClass = androidx.media3.common.util.UnstableApi.class)`" errorLine1="            .distinctBy { it.url }" errorLine2="                             ~~~">
+        <location file="src/main/java/com/phlox/tvwebbrowser/browser/StreamDownloads.kt" />
+    </issue>
+    <issue id="UnsafeOptInUsageError" message="This declaration is opt-in and its usage should be marked with `@androidx.media3.common.util.UnstableApi` or `@OptIn(markerClass = androidx.media3.common.util.UnstableApi.class)`" errorLine1="            .sortedWith(compareByDescending&lt;HlsMultivariantPlaylist.Variant&gt; { it.format.height }" errorLine2="                                                                                  ~~~~~~">
+        <location file="src/main/java/com/phlox/tvwebbrowser/browser/StreamDownloads.kt" />
+    </issue>
+    <issue id="UnsafeOptInUsageError" message="This declaration is opt-in and its usage should be marked with `@androidx.media3.common.util.UnstableApi` or `@OptIn(markerClass = androidx.media3.common.util.UnstableApi.class)`" errorLine1="                .thenByDescending { bitrateOf(it.format) })" errorLine2="                                                 ~~~~~~">
+        <location file="src/main/java/com/phlox/tvwebbrowser/browser/StreamDownloads.kt" />
+    </issue>
+    <issue id="UnsafeOptInUsageError" message="This declaration is opt-in and its usage should be marked with `@androidx.media3.common.util.UnstableApi` or `@OptIn(markerClass = androidx.media3.common.util.UnstableApi.class)`" errorLine1="        val best = variants.first().url.toString()" errorLine2="                                    ~~~">
+        <location file="src/main/java/com/phlox/tvwebbrowser/browser/StreamDownloads.kt" />
+    </issue>
+    <issue id="UnsafeOptInUsageError" message="This declaration is opt-in and its usage should be marked with `@androidx.media3.common.util.UnstableApi` or `@OptIn(markerClass = androidx.media3.common.util.UnstableApi.class)`" errorLine1="        return Result.Options(variants.map { variant -&gt;" errorLine2="                                             ~~~~~~~">
+        <location file="src/main/java/com/phlox/tvwebbrowser/browser/StreamDownloads.kt" />
+    </issue>
+    <issue id="UnsafeOptInUsageError" message="This declaration is opt-in and its usage should be marked with `@androidx.media3.common.util.UnstableApi` or `@OptIn(markerClass = androidx.media3.common.util.UnstableApi.class)`" errorLine1="            val height = variant.format.height.takeIf { it &gt; 0 }" errorLine2="                                 ~~~~~~">
+        <location file="src/main/java/com/phlox/tvwebbrowser/browser/StreamDownloads.kt" />
+    </issue>
+    <issue id="UnsafeOptInUsageError" message="This declaration is opt-in and its usage should be marked with `@androidx.media3.common.util.UnstableApi` or `@OptIn(markerClass = androidx.media3.common.util.UnstableApi.class)`" errorLine1="            val bitrate = bitrateOf(variant.format)" errorLine2="                                            ~~~~~~">
+        <location file="src/main/java/com/phlox/tvwebbrowser/browser/StreamDownloads.kt" />
+    </issue>
+    <issue id="UnsafeOptInUsageError" message="This declaration is opt-in and its usage should be marked with `@androidx.media3.common.util.UnstableApi` or `@OptIn(markerClass = androidx.media3.common.util.UnstableApi.class)`" errorLine1="            Option(StreamSpec(StreamSpec.Kind.HLS, variant.url.toString(), height = height," errorLine2="                                                           ~~~">
+        <location file="src/main/java/com/phlox/tvwebbrowser/browser/StreamDownloads.kt" />
+    </issue>
+    <issue id="UnsafeOptInUsageError" message="This declaration is opt-in and its usage should be marked with `@androidx.media3.common.util.UnstableApi` or `@OptIn(markerClass = androidx.media3.common.util.UnstableApi.class)`" errorLine1="                audioUrl = audioOf(playlist, variant)?.url?.toString()), height ?: 0, bitrate)" errorLine2="                                                       ~~~">
+        <location file="src/main/java/com/phlox/tvwebbrowser/browser/StreamDownloads.kt" />
+    </issue>
+    <issue id="UnsafeOptInUsageError" message="This declaration is opt-in and its usage should be marked with `@androidx.media3.common.util.UnstableApi` or `@OptIn(markerClass = androidx.media3.common.util.UnstableApi.class)`" errorLine1="    fun audioOf(playlist: HlsMultivariantPlaylist, variant: HlsMultivariantPlaylist.Variant): HlsMultivariantPlaylist.Rendition? {" errorLine2="                          ~~~~~~~~~~~~~~~~~~~~~~~">
+        <location file="src/main/java/com/phlox/tvwebbrowser/browser/StreamDownloads.kt" />
+    </issue>
+    <issue id="UnsafeOptInUsageError" message="This declaration is opt-in and its usage should be marked with `@androidx.media3.common.util.UnstableApi` or `@OptIn(markerClass = androidx.media3.common.util.UnstableApi.class)`" errorLine1="    fun audioOf(playlist: HlsMultivariantPlaylist, variant: HlsMultivariantPlaylist.Variant): HlsMultivariantPlaylist.Rendition? {" errorLine2="                                                            ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~">
+        <location file="src/main/java/com/phlox/tvwebbrowser/browser/StreamDownloads.kt" />
+    </issue>
+    <issue id="UnsafeOptInUsageError" message="This declaration is opt-in and its usage should be marked with `@androidx.media3.common.util.UnstableApi` or `@OptIn(markerClass = androidx.media3.common.util.UnstableApi.class)`" errorLine1="    fun audioOf(playlist: HlsMultivariantPlaylist, variant: HlsMultivariantPlaylist.Variant): HlsMultivariantPlaylist.Rendition? {" errorLine2="                                                                                              ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~">
+        <location file="src/main/java/com/phlox/tvwebbrowser/browser/StreamDownloads.kt" />
+    </issue>
+    <issue id="UnsafeOptInUsageError" message="This declaration is opt-in and its usage should be marked with `@androidx.media3.common.util.UnstableApi` or `@OptIn(markerClass = androidx.media3.common.util.UnstableApi.class)`" errorLine1="        val group = variant.audioGroupId ?: return null" errorLine2="                            ~~~~~~~~~~~~">
+        <location file="src/main/java/com/phlox/tvwebbrowser/browser/StreamDownloads.kt" />
+    </issue>
+    <issue id="UnsafeOptInUsageError" message="This declaration is opt-in and its usage should be marked with `@androidx.media3.common.util.UnstableApi` or `@OptIn(markerClass = androidx.media3.common.util.UnstableApi.class)`" errorLine1="        val renditions = playlist.audios.filter { it.groupId == group &amp;&amp; it.url != null }" errorLine2="                                  ~~~~~~">
+        <location file="src/main/java/com/phlox/tvwebbrowser/browser/StreamDownloads.kt" />
+    </issue>
+    <issue id="UnsafeOptInUsageError" message="This declaration is opt-in and its usage should be marked with `@androidx.media3.common.util.UnstableApi` or `@OptIn(markerClass = androidx.media3.common.util.UnstableApi.class)`" errorLine1="        val renditions = playlist.audios.filter { it.groupId == group &amp;&amp; it.url != null }" errorLine2="                                                     ~~~~~~~">
+        <location file="src/main/java/com/phlox/tvwebbrowser/browser/StreamDownloads.kt" />
+    </issue>
+    <issue id="UnsafeOptInUsageError" message="This declaration is opt-in and its usage should be marked with `@androidx.media3.common.util.UnstableApi` or `@OptIn(markerClass = androidx.media3.common.util.UnstableApi.class)`" errorLine1="        val renditions = playlist.audios.filter { it.groupId == group &amp;&amp; it.url != null }" errorLine2="                                                                            ~~~">
+        <location file="src/main/java/com/phlox/tvwebbrowser/browser/StreamDownloads.kt" />
+    </issue>
+    <issue id="UnsafeOptInUsageError" message="This declaration is opt-in and its usage should be marked with `@androidx.media3.common.util.UnstableApi` or `@OptIn(markerClass = androidx.media3.common.util.UnstableApi.class)`" errorLine1="        return renditions.firstOrNull { rendition -&gt;" errorLine2="                                        ~~~~~~~~~">
+        <location file="src/main/java/com/phlox/tvwebbrowser/browser/StreamDownloads.kt" />
+    </issue>
+    <issue id="UnsafeOptInUsageError" message="This declaration is opt-in and its usage should be marked with `@androidx.media3.common.util.UnstableApi` or `@OptIn(markerClass = androidx.media3.common.util.UnstableApi.class)`" errorLine1="            rendition.format.language?.let { Locale.forLanguageTag(it).language } == system" errorLine2="                      ~~~~~~">
+        <location file="src/main/java/com/phlox/tvwebbrowser/browser/StreamDownloads.kt" />
+    </issue>
+    <issue id="UnsafeOptInUsageError" message="This declaration is opt-in and its usage should be marked with `@androidx.media3.common.util.UnstableApi` or `@OptIn(markerClass = androidx.media3.common.util.UnstableApi.class)`" errorLine1="        } ?: renditions.firstOrNull { it.format.selectionFlags and C.SELECTION_FLAG_DEFAULT != 0 }" errorLine2="                                         ~~~~~~">
+        <location file="src/main/java/com/phlox/tvwebbrowser/browser/StreamDownloads.kt" />
+    </issue>
+    <issue id="UnsafeOptInUsageError" message="This declaration is opt-in and its usage should be marked with `@androidx.media3.common.util.UnstableApi` or `@OptIn(markerClass = androidx.media3.common.util.UnstableApi.class)`" errorLine1="    private fun dash(manifest: DashManifest, url: String): Result {" errorLine2="                               ~~~~~~~~~~~~">
+        <location file="src/main/java/com/phlox/tvwebbrowser/browser/StreamDownloads.kt" />
+    </issue>
+    <issue id="UnsafeOptInUsageError" message="This declaration is opt-in and its usage should be marked with `@androidx.media3.common.util.UnstableApi` or `@OptIn(markerClass = androidx.media3.common.util.UnstableApi.class)`" errorLine1="        val period = (0 until manifest.getPeriodCount()).map { manifest.getPeriod(it) }" errorLine2="            ~~~~~~">
+        <location file="src/main/java/com/phlox/tvwebbrowser/browser/StreamDownloads.kt" />
+    </issue>
+    <issue id="UnsafeOptInUsageError" message="This declaration is opt-in and its usage should be marked with `@androidx.media3.common.util.UnstableApi` or `@OptIn(markerClass = androidx.media3.common.util.UnstableApi.class)`" errorLine1="        val period = (0 until manifest.getPeriodCount()).map { manifest.getPeriod(it) }" errorLine2="                                       ~~~~~~~~~~~~~~">
+        <location file="src/main/java/com/phlox/tvwebbrowser/browser/StreamDownloads.kt" />
+    </issue>
+    <issue id="UnsafeOptInUsageError" message="This declaration is opt-in and its usage should be marked with `@androidx.media3.common.util.UnstableApi` or `@OptIn(markerClass = androidx.media3.common.util.UnstableApi.class)`" errorLine1="        val period = (0 until manifest.getPeriodCount()).map { manifest.getPeriod(it) }" errorLine2="                                                                        ~~~~~~~~~">
+        <location file="src/main/java/com/phlox/tvwebbrowser/browser/StreamDownloads.kt" />
+    </issue>
+    <issue id="UnsafeOptInUsageError" message="This declaration is opt-in and its usage should be marked with `@androidx.media3.common.util.UnstableApi` or `@OptIn(markerClass = androidx.media3.common.util.UnstableApi.class)`" errorLine1="        val videos = all.filter { !DashPlan.isProtected(it) &amp;&amp; StreamMuxer.isSupported(it.format) }" errorLine2="                                                                                          ~~~~~~">
+        <location file="src/main/java/com/phlox/tvwebbrowser/browser/StreamDownloads.kt" />
+    </issue>
+    <issue id="UnsafeOptInUsageError" message="This declaration is opt-in and its usage should be marked with `@androidx.media3.common.util.UnstableApi` or `@OptIn(markerClass = androidx.media3.common.util.UnstableApi.class)`" errorLine1="        val audio = DashPlan.defaultAudio(period)" errorLine2="            ~~~~~">
+        <location file="src/main/java/com/phlox/tvwebbrowser/browser/StreamDownloads.kt" />
+    </issue>
+    <issue id="UnsafeOptInUsageError" message="This declaration is opt-in and its usage should be marked with `@androidx.media3.common.util.UnstableApi` or `@OptIn(markerClass = androidx.media3.common.util.UnstableApi.class)`" errorLine1="        val durationUs = if (manifest.durationMs != C.TIME_UNSET) manifest.durationMs * 1000" errorLine2="                                      ~~~~~~~~~~">
+        <location file="src/main/java/com/phlox/tvwebbrowser/browser/StreamDownloads.kt" />
+    </issue>
+    <issue id="UnsafeOptInUsageError" message="This declaration is opt-in and its usage should be marked with `@androidx.media3.common.util.UnstableApi` or `@OptIn(markerClass = androidx.media3.common.util.UnstableApi.class)`" errorLine1="        val durationUs = if (manifest.durationMs != C.TIME_UNSET) manifest.durationMs * 1000" errorLine2="                                                                           ~~~~~~~~~~">
+        <location file="src/main/java/com/phlox/tvwebbrowser/browser/StreamDownloads.kt" />
+    </issue>
+    <issue id="UnsafeOptInUsageError" message="This declaration is opt-in and its usage should be marked with `@androidx.media3.common.util.UnstableApi` or `@OptIn(markerClass = androidx.media3.common.util.UnstableApi.class)`" errorLine1="            else (0 until manifest.getPeriodCount()).sumOf { manifest.getPeriodDurationUs(it) }" errorLine2="                                   ~~~~~~~~~~~~~~">
+        <location file="src/main/java/com/phlox/tvwebbrowser/browser/StreamDownloads.kt" />
+    </issue>
+    <issue id="UnsafeOptInUsageError" message="This declaration is opt-in and its usage should be marked with `@androidx.media3.common.util.UnstableApi` or `@OptIn(markerClass = androidx.media3.common.util.UnstableApi.class)`" errorLine1="            else (0 until manifest.getPeriodCount()).sumOf { manifest.getPeriodDurationUs(it) }" errorLine2="                                                                      ~~~~~~~~~~~~~~~~~~~">
+        <location file="src/main/java/com/phlox/tvwebbrowser/browser/StreamDownloads.kt" />
+    </issue>
+    <issue id="UnsafeOptInUsageError" message="This declaration is opt-in and its usage should be marked with `@androidx.media3.common.util.UnstableApi` or `@OptIn(markerClass = androidx.media3.common.util.UnstableApi.class)`" errorLine1="        val best = videos.groupBy { it.format.height }.values" errorLine2="                                       ~~~~~~">
+        <location file="src/main/java/com/phlox/tvwebbrowser/browser/StreamDownloads.kt" />
+    </issue>
+    <issue id="UnsafeOptInUsageError" message="This declaration is opt-in and its usage should be marked with `@androidx.media3.common.util.UnstableApi` or `@OptIn(markerClass = androidx.media3.common.util.UnstableApi.class)`" errorLine1="            .map { sameHeight -&gt; sameHeight.minWith(compareBy&lt;Representation&gt; { codecRank(it.format) }.thenByDescending { it.format.bitrate }) }" errorLine2="                                                                                             ~~~~~~">
+        <location file="src/main/java/com/phlox/tvwebbrowser/browser/StreamDownloads.kt" />
+    </issue>
+    <issue id="UnsafeOptInUsageError" message="This declaration is opt-in and its usage should be marked with `@androidx.media3.common.util.UnstableApi` or `@OptIn(markerClass = androidx.media3.common.util.UnstableApi.class)`" errorLine1="            .map { sameHeight -&gt; sameHeight.minWith(compareBy&lt;Representation&gt; { codecRank(it.format) }.thenByDescending { it.format.bitrate }) }" errorLine2="                                                                                                                             ~~~~~~">
+        <location file="src/main/java/com/phlox/tvwebbrowser/browser/StreamDownloads.kt" />
+    </issue>
+    <issue id="UnsafeOptInUsageError" message="This declaration is opt-in and its usage should be marked with `@androidx.media3.common.util.UnstableApi` or `@OptIn(markerClass = androidx.media3.common.util.UnstableApi.class)`" errorLine1="            .map { sameHeight -&gt; sameHeight.minWith(compareBy&lt;Representation&gt; { codecRank(it.format) }.thenByDescending { it.format.bitrate }) }" errorLine2="                                                                                                                                    ~~~~~~~">
+        <location file="src/main/java/com/phlox/tvwebbrowser/browser/StreamDownloads.kt" />
+    </issue>
+    <issue id="UnsafeOptInUsageError" message="This declaration is opt-in and its usage should be marked with `@androidx.media3.common.util.UnstableApi` or `@OptIn(markerClass = androidx.media3.common.util.UnstableApi.class)`" errorLine1="            .sortedByDescending { it.format.height }" errorLine2="                                     ~~~~~~">
+        <location file="src/main/java/com/phlox/tvwebbrowser/browser/StreamDownloads.kt" />
+    </issue>
+    <issue id="UnsafeOptInUsageError" message="This declaration is opt-in and its usage should be marked with `@androidx.media3.common.util.UnstableApi` or `@OptIn(markerClass = androidx.media3.common.util.UnstableApi.class)`" errorLine1="        return Result.Options(best.map { video -&gt;" errorLine2="                                         ~~~~~">
+        <location file="src/main/java/com/phlox/tvwebbrowser/browser/StreamDownloads.kt" />
+    </issue>
+    <issue id="UnsafeOptInUsageError" message="This declaration is opt-in and its usage should be marked with `@androidx.media3.common.util.UnstableApi` or `@OptIn(markerClass = androidx.media3.common.util.UnstableApi.class)`" errorLine1="            val height = video.format.height.takeIf { it &gt; 0 }" errorLine2="                               ~~~~~~">
+        <location file="src/main/java/com/phlox/tvwebbrowser/browser/StreamDownloads.kt" />
+    </issue>
+    <issue id="UnsafeOptInUsageError" message="This declaration is opt-in and its usage should be marked with `@androidx.media3.common.util.UnstableApi` or `@OptIn(markerClass = androidx.media3.common.util.UnstableApi.class)`" errorLine1="            val videoBitrate = video.format.bitrate.takeIf { it &gt; 0 }" errorLine2="                                     ~~~~~~">
+        <location file="src/main/java/com/phlox/tvwebbrowser/browser/StreamDownloads.kt" />
+    </issue>
+    <issue id="UnsafeOptInUsageError" message="This declaration is opt-in and its usage should be marked with `@androidx.media3.common.util.UnstableApi` or `@OptIn(markerClass = androidx.media3.common.util.UnstableApi.class)`" errorLine1="            val videoBitrate = video.format.bitrate.takeIf { it &gt; 0 }" errorLine2="                                            ~~~~~~~">
+        <location file="src/main/java/com/phlox/tvwebbrowser/browser/StreamDownloads.kt" />
+    </issue>
+    <issue id="UnsafeOptInUsageError" message="This declaration is opt-in and its usage should be marked with `@androidx.media3.common.util.UnstableApi` or `@OptIn(markerClass = androidx.media3.common.util.UnstableApi.class)`" errorLine1="            val bitrate = (videoBitrate ?: 0) + (audio?.format?.bitrate?.coerceAtLeast(0) ?: 0)" errorLine2="                                                        ~~~~~~">
+        <location file="src/main/java/com/phlox/tvwebbrowser/browser/StreamDownloads.kt" />
+    </issue>
+    <issue id="UnsafeOptInUsageError" message="This declaration is opt-in and its usage should be marked with `@androidx.media3.common.util.UnstableApi` or `@OptIn(markerClass = androidx.media3.common.util.UnstableApi.class)`" errorLine1="            val bitrate = (videoBitrate ?: 0) + (audio?.format?.bitrate?.coerceAtLeast(0) ?: 0)" errorLine2="                                                                ~~~~~~~">
+        <location file="src/main/java/com/phlox/tvwebbrowser/browser/StreamDownloads.kt" />
+    </issue>
+    <issue id="UnsafeOptInUsageError" message="This declaration is opt-in and its usage should be marked with `@androidx.media3.common.util.UnstableApi` or `@OptIn(markerClass = androidx.media3.common.util.UnstableApi.class)`" errorLine1="                duration = durationUs.takeIf { it &gt; 0 }?.let { it / 1e6 }, videoId = video.format.id," errorLine2="                                                                                           ~~~~~~">
+        <location file="src/main/java/com/phlox/tvwebbrowser/browser/StreamDownloads.kt" />
+    </issue>
+    <issue id="UnsafeOptInUsageError" message="This declaration is opt-in and its usage should be marked with `@androidx.media3.common.util.UnstableApi` or `@OptIn(markerClass = androidx.media3.common.util.UnstableApi.class)`" errorLine1="                videoBitrate = videoBitrate, audioId = audio?.format?.id, audioLanguage = audio?.format?.language)," errorLine2="                                                              ~~~~~~">
+        <location file="src/main/java/com/phlox/tvwebbrowser/browser/StreamDownloads.kt" />
+    </issue>
+    <issue id="UnsafeOptInUsageError" message="This declaration is opt-in and its usage should be marked with `@androidx.media3.common.util.UnstableApi` or `@OptIn(markerClass = androidx.media3.common.util.UnstableApi.class)`" errorLine1="                videoBitrate = videoBitrate, audioId = audio?.format?.id, audioLanguage = audio?.format?.language)," errorLine2="                                                                                                 ~~~~~~">
+        <location file="src/main/java/com/phlox/tvwebbrowser/browser/StreamDownloads.kt" />
+    </issue>
+    <issue id="UnsafeOptInUsageError" message="This declaration is opt-in and its usage should be marked with `@androidx.media3.common.util.UnstableApi` or `@OptIn(markerClass = androidx.media3.common.util.UnstableApi.class)`" errorLine1="        if (format.averageBitrate &gt; 0) format.averageBitrate else maxOf(format.peakBitrate, format.bitrate)" errorLine2="                   ~~~~~~~~~~~~~~">
+        <location file="src/main/java/com/phlox/tvwebbrowser/browser/StreamDownloads.kt" />
+    </issue>
+    <issue id="UnsafeOptInUsageError" message="This declaration is opt-in and its usage should be marked with `@androidx.media3.common.util.UnstableApi` or `@OptIn(markerClass = androidx.media3.common.util.UnstableApi.class)`" errorLine1="        if (format.averageBitrate &gt; 0) format.averageBitrate else maxOf(format.peakBitrate, format.bitrate)" errorLine2="                                              ~~~~~~~~~~~~~~">
+        <location file="src/main/java/com/phlox/tvwebbrowser/browser/StreamDownloads.kt" />
+    </issue>
+    <issue id="UnsafeOptInUsageError" message="This declaration is opt-in and its usage should be marked with `@androidx.media3.common.util.UnstableApi` or `@OptIn(markerClass = androidx.media3.common.util.UnstableApi.class)`" errorLine1="        if (format.averageBitrate &gt; 0) format.averageBitrate else maxOf(format.peakBitrate, format.bitrate)" errorLine2="                                                                               ~~~~~~~~~~~">
+        <location file="src/main/java/com/phlox/tvwebbrowser/browser/StreamDownloads.kt" />
+    </issue>
+    <issue id="UnsafeOptInUsageError" message="This declaration is opt-in and its usage should be marked with `@androidx.media3.common.util.UnstableApi` or `@OptIn(markerClass = androidx.media3.common.util.UnstableApi.class)`" errorLine1="        if (format.averageBitrate &gt; 0) format.averageBitrate else maxOf(format.peakBitrate, format.bitrate)" errorLine2="                                                                                                   ~~~~~~~">
+        <location file="src/main/java/com/phlox/tvwebbrowser/browser/StreamDownloads.kt" />
+    </issue>
+    <issue id="UnsafeOptInUsageError" message="This declaration is opt-in and its usage should be marked with `@androidx.media3.common.util.UnstableApi` or `@OptIn(markerClass = androidx.media3.common.util.UnstableApi.class)`" errorLine1="class StreamMuxer(private val muxer: Muxer, private val shouldStop: () -&gt; Boolean = { false }) {" errorLine2="                                     ~~~~~">
+        <location file="src/main/java/com/phlox/tvwebbrowser/service/downloads/stream/StreamMuxer.kt" />
+    </issue>
+    <issue id="UnsafeOptInUsageError" message="This declaration is opt-in and its usage should be marked with `@androidx.media3.common.util.UnstableApi` or `@OptIn(markerClass = androidx.media3.common.util.UnstableApi.class)`" errorLine1="        fun muxerFor(output: FileOutputStream): Muxer {" errorLine2="                                                ~~~~~">
+        <location file="src/main/java/com/phlox/tvwebbrowser/service/downloads/stream/StreamMuxer.kt" />
+    </issue>
+    <issue id="UnsafeOptInUsageError" message="This declaration is opt-in and its usage should be marked with `@androidx.media3.common.util.UnstableApi` or `@OptIn(markerClass = androidx.media3.common.util.UnstableApi.class)`" errorLine1="            return if (seekable) Mp4Muxer.Builder(SeekableMuxerOutput.of(output)).build()" errorLine2="                                          ~~~~~~~">
+        <location file="src/main/java/com/phlox/tvwebbrowser/service/downloads/stream/StreamMuxer.kt" />
+    </issue>
+    <issue id="UnsafeOptInUsageError" message="This declaration is opt-in and its usage should be marked with `@androidx.media3.common.util.UnstableApi` or `@OptIn(markerClass = androidx.media3.common.util.UnstableApi.class)`" errorLine1="            return if (seekable) Mp4Muxer.Builder(SeekableMuxerOutput.of(output)).build()" errorLine2="                                                                      ~~">
+        <location file="src/main/java/com/phlox/tvwebbrowser/service/downloads/stream/StreamMuxer.kt" />
+    </issue>
+    <issue id="UnsafeOptInUsageError" message="This declaration is opt-in and its usage should be marked with `@androidx.media3.common.util.UnstableApi` or `@OptIn(markerClass = androidx.media3.common.util.UnstableApi.class)`" errorLine1="            return if (seekable) Mp4Muxer.Builder(SeekableMuxerOutput.of(output)).build()" errorLine2="                                                                                  ~~~~~">
+        <location file="src/main/java/com/phlox/tvwebbrowser/service/downloads/stream/StreamMuxer.kt" />
+    </issue>
+    <issue id="UnsafeOptInUsageError" message="This declaration is opt-in and its usage should be marked with `@androidx.media3.common.util.UnstableApi` or `@OptIn(markerClass = androidx.media3.common.util.UnstableApi.class)`" errorLine1="                else FragmentedMp4Muxer.Builder(output.channel).build()" errorLine2="                                        ~~~~~~~">
+        <location file="src/main/java/com/phlox/tvwebbrowser/service/downloads/stream/StreamMuxer.kt" />
+    </issue>
+    <issue id="UnsafeOptInUsageError" message="This declaration is opt-in and its usage should be marked with `@androidx.media3.common.util.UnstableApi` or `@OptIn(markerClass = androidx.media3.common.util.UnstableApi.class)`" errorLine1="                else FragmentedMp4Muxer.Builder(output.channel).build()" errorLine2="                                                                ~~~~~">
+        <location file="src/main/java/com/phlox/tvwebbrowser/service/downloads/stream/StreamMuxer.kt" />
+    </issue>
+    <issue id="UnsafeOptInUsageError" message="This declaration is opt-in and its usage should be marked with `@androidx.media3.common.util.UnstableApi` or `@OptIn(markerClass = androidx.media3.common.util.UnstableApi.class)`" errorLine1="                MimeTypes.isVideo(mime) -&gt; mime in Mp4Muxer.SUPPORTED_VIDEO_SAMPLE_MIME_TYPES" errorLine2="                          ~~~~~~~">
+        <location file="src/main/java/com/phlox/tvwebbrowser/service/downloads/stream/StreamMuxer.kt" />
+    </issue>
+    <issue id="UnsafeOptInUsageError" message="This declaration is opt-in and its usage should be marked with `@androidx.media3.common.util.UnstableApi` or `@OptIn(markerClass = androidx.media3.common.util.UnstableApi.class)`" errorLine1="                MimeTypes.isVideo(mime) -&gt; mime in Mp4Muxer.SUPPORTED_VIDEO_SAMPLE_MIME_TYPES" errorLine2="                                                            ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~">
+        <location file="src/main/java/com/phlox/tvwebbrowser/service/downloads/stream/StreamMuxer.kt" />
+    </issue>
+    <issue id="UnsafeOptInUsageError" message="This declaration is opt-in and its usage should be marked with `@androidx.media3.common.util.UnstableApi` or `@OptIn(markerClass = androidx.media3.common.util.UnstableApi.class)`" errorLine1="                MimeTypes.isAudio(mime) -&gt; mime in Mp4Muxer.SUPPORTED_AUDIO_SAMPLE_MIME_TYPES" errorLine2="                          ~~~~~~~">
+        <location file="src/main/java/com/phlox/tvwebbrowser/service/downloads/stream/StreamMuxer.kt" />
+    </issue>
+    <issue id="UnsafeOptInUsageError" message="This declaration is opt-in and its usage should be marked with `@androidx.media3.common.util.UnstableApi` or `@OptIn(markerClass = androidx.media3.common.util.UnstableApi.class)`" errorLine1="                MimeTypes.isAudio(mime) -&gt; mime in Mp4Muxer.SUPPORTED_AUDIO_SAMPLE_MIME_TYPES" errorLine2="                                                            ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~">
+        <location file="src/main/java/com/phlox/tvwebbrowser/service/downloads/stream/StreamMuxer.kt" />
+    </issue>
+    <issue id="UnsafeOptInUsageError" message="This declaration is opt-in and its usage should be marked with `@androidx.media3.common.util.UnstableApi` or `@OptIn(markerClass = androidx.media3.common.util.UnstableApi.class)`" errorLine1="    private class Sample(val type: Int, val data: ByteBuffer, val info: BufferInfo)" errorLine2="                                                                        ~~~~~~~~~~">
+        <location file="src/main/java/com/phlox/tvwebbrowser/service/downloads/stream/StreamMuxer.kt" />
+    </issue>
+    <issue id="UnsafeOptInUsageError" message="This declaration is opt-in and its usage should be marked with `@androidx.media3.common.util.UnstableApi` or `@OptIn(markerClass = androidx.media3.common.util.UnstableApi.class)`" errorLine1="        val adjuster = TimestampAdjuster(TIME_OFFSET_US + startUs)" errorLine2="            ~~~~~~~~">
+        <location file="src/main/java/com/phlox/tvwebbrowser/service/downloads/stream/StreamMuxer.kt" />
+    </issue>
+    <issue id="UnsafeOptInUsageError" message="This declaration is opt-in and its usage should be marked with `@androidx.media3.common.util.UnstableApi` or `@OptIn(markerClass = androidx.media3.common.util.UnstableApi.class)`" errorLine1="        val adjuster = TimestampAdjuster(TIME_OFFSET_US + startUs)" errorLine2="                       ~~~~~~~~~~~~~~~~~">
+        <location file="src/main/java/com/phlox/tvwebbrowser/service/downloads/stream/StreamMuxer.kt" />
+    </issue>
+    <issue id="UnsafeOptInUsageError" message="This declaration is opt-in and its usage should be marked with `@androidx.media3.common.util.UnstableApi` or `@OptIn(markerClass = androidx.media3.common.util.UnstableApi.class)`" errorLine1="        muxer.close()" errorLine2="              ~~~~~">
+        <location file="src/main/java/com/phlox/tvwebbrowser/service/downloads/stream/StreamMuxer.kt" />
+    </issue>
+    <issue id="UnsafeOptInUsageError" message="This declaration is opt-in and its usage should be marked with `@androidx.media3.common.util.UnstableApi` or `@OptIn(markerClass = androidx.media3.common.util.UnstableApi.class)`" errorLine1="            muxerTracks[type] = muxer.addTrack(format)" errorLine2="            ~~~~~~~~~~~~~~~~~">
+        <location file="src/main/java/com/phlox/tvwebbrowser/service/downloads/stream/StreamMuxer.kt" />
+    </issue>
+    <issue id="UnsafeOptInUsageError" message="This declaration is opt-in and its usage should be marked with `@androidx.media3.common.util.UnstableApi` or `@OptIn(markerClass = androidx.media3.common.util.UnstableApi.class)`" errorLine1="            muxerTracks[type] = muxer.addTrack(format)" errorLine2="                                      ~~~~~~~~">
+        <location file="src/main/java/com/phlox/tvwebbrowser/service/downloads/stream/StreamMuxer.kt" />
+    </issue>
+    <issue id="UnsafeOptInUsageError" message="This declaration is opt-in and its usage should be marked with `@androidx.media3.common.util.UnstableApi` or `@OptIn(markerClass = androidx.media3.common.util.UnstableApi.class)`" errorLine1="            val reader = readers.filter { it.queue.isNotEmpty() }.minByOrNull { it.queue.first().info.presentationTimeUs } ?: return" errorLine2="                                                                                                      ~~~~~~~~~~~~~~~~~~">
+        <location file="src/main/java/com/phlox/tvwebbrowser/service/downloads/stream/StreamMuxer.kt" />
+    </issue>
+    <issue id="UnsafeOptInUsageError" message="This declaration is opt-in and its usage should be marked with `@androidx.media3.common.util.UnstableApi` or `@OptIn(markerClass = androidx.media3.common.util.UnstableApi.class)`" errorLine1="        muxer.writeSampleData(track, sample.data, sample.info)" errorLine2="              ~~~~~~~~~~~~~~~">
+        <location file="src/main/java/com/phlox/tvwebbrowser/service/downloads/stream/StreamMuxer.kt" />
+    </issue>
+    <issue id="UnsafeOptInUsageError" message="This declaration is opt-in and its usage should be marked with `@androidx.media3.common.util.UnstableApi` or `@OptIn(markerClass = androidx.media3.common.util.UnstableApi.class)`" errorLine1="    private inner class SourceReader(source: Source, adjuster: TimestampAdjuster, timeOffsetUs: Long) : ExtractorOutput {" errorLine2="                                                               ~~~~~~~~~~~~~~~~~">
+        <location file="src/main/java/com/phlox/tvwebbrowser/service/downloads/stream/StreamMuxer.kt" />
+    </issue>
+    <issue id="UnsafeOptInUsageError" message="This declaration is opt-in and its usage should be marked with `@androidx.media3.common.util.UnstableApi` or `@OptIn(markerClass = androidx.media3.common.util.UnstableApi.class)`" errorLine1="    private inner class SourceReader(source: Source, adjuster: TimestampAdjuster, timeOffsetUs: Long) : ExtractorOutput {" errorLine2="                                                                                                        ~~~~~~~~~~~~~~~">
+        <location file="src/main/java/com/phlox/tvwebbrowser/service/downloads/stream/StreamMuxer.kt" />
+    </issue>
+    <issue id="UnsafeOptInUsageError" message="This declaration is opt-in and its usage should be marked with `@androidx.media3.common.util.UnstableApi` or `@OptIn(markerClass = androidx.media3.common.util.UnstableApi.class)`" errorLine1="        private val input: ExtractorInput = DefaultExtractorInput(InputReader(source.input), 0, C.LENGTH_UNSET.toLong())" errorLine2="                           ~~~~~~~~~~~~~~">
+        <location file="src/main/java/com/phlox/tvwebbrowser/service/downloads/stream/StreamMuxer.kt" />
+    </issue>
+    <issue id="UnsafeOptInUsageError" message="This declaration is opt-in and its usage should be marked with `@androidx.media3.common.util.UnstableApi` or `@OptIn(markerClass = androidx.media3.common.util.UnstableApi.class)`" errorLine1="        private val input: ExtractorInput = DefaultExtractorInput(InputReader(source.input), 0, C.LENGTH_UNSET.toLong())" errorLine2="                                            ~~~~~~~~~~~~~~~~~~~~~">
+        <location file="src/main/java/com/phlox/tvwebbrowser/service/downloads/stream/StreamMuxer.kt" />
+    </issue>
+    <issue id="UnsafeOptInUsageError" message="This declaration is opt-in and its usage should be marked with `@androidx.media3.common.util.UnstableApi` or `@OptIn(markerClass = androidx.media3.common.util.UnstableApi.class)`" errorLine1="        private val position = PositionHolder()" errorLine2="                    ~~~~~~~~">
+        <location file="src/main/java/com/phlox/tvwebbrowser/service/downloads/stream/StreamMuxer.kt" />
+    </issue>
+    <issue id="UnsafeOptInUsageError" message="This declaration is opt-in and its usage should be marked with `@androidx.media3.common.util.UnstableApi` or `@OptIn(markerClass = androidx.media3.common.util.UnstableApi.class)`" errorLine1="        private val position = PositionHolder()" errorLine2="                               ~~~~~~~~~~~~~~">
+        <location file="src/main/java/com/phlox/tvwebbrowser/service/downloads/stream/StreamMuxer.kt" />
+    </issue>
+    <issue id="UnsafeOptInUsageError" message="This declaration is opt-in and its usage should be marked with `@androidx.media3.common.util.UnstableApi` or `@OptIn(markerClass = androidx.media3.common.util.UnstableApi.class)`" errorLine1="        private val extractor: Extractor" errorLine2="                               ~~~~~~~~~">
+        <location file="src/main/java/com/phlox/tvwebbrowser/service/downloads/stream/StreamMuxer.kt" />
+    </issue>
+    <issue id="UnsafeOptInUsageError" message="This declaration is opt-in and its usage should be marked with `@androidx.media3.common.util.UnstableApi` or `@OptIn(markerClass = androidx.media3.common.util.UnstableApi.class)`" errorLine1="            val candidates: List&lt;Pair&lt;Extractor, Boolean&gt;&gt; = if (source.hasInit) {" errorLine2="                                      ~~~~~~~~~">
+        <location file="src/main/java/com/phlox/tvwebbrowser/service/downloads/stream/StreamMuxer.kt" />
+    </issue>
+    <issue id="UnsafeOptInUsageError" message="This declaration is opt-in and its usage should be marked with `@androidx.media3.common.util.UnstableApi` or `@OptIn(markerClass = androidx.media3.common.util.UnstableApi.class)`" errorLine1="                listOf(fragmentedMp4(adjuster) to false, MatroskaExtractor(SubtitleParser.Factory.UNSUPPORTED) to true)" errorLine2="                                                         ~~~~~~~~~~~~~~~~~">
+        <location file="src/main/java/com/phlox/tvwebbrowser/service/downloads/stream/StreamMuxer.kt" />
+    </issue>
+    <issue id="UnsafeOptInUsageError" message="This declaration is opt-in and its usage should be marked with `@androidx.media3.common.util.UnstableApi` or `@OptIn(markerClass = androidx.media3.common.util.UnstableApi.class)`" errorLine1="                listOf(fragmentedMp4(adjuster) to false, MatroskaExtractor(SubtitleParser.Factory.UNSUPPORTED) to true)" errorLine2="                                                                                                  ~~~~~~~~~~~">
+        <location file="src/main/java/com/phlox/tvwebbrowser/service/downloads/stream/StreamMuxer.kt" />
+    </issue>
+    <issue id="UnsafeOptInUsageError" message="This declaration is opt-in and its usage should be marked with `@androidx.media3.common.util.UnstableApi` or `@OptIn(markerClass = androidx.media3.common.util.UnstableApi.class)`" errorLine1="                listOf(ts(adjuster) to false, AdtsExtractor() to true, fragmentedMp4(adjuster) to false," errorLine2="                                              ~~~~~~~~~~~~~">
+        <location file="src/main/java/com/phlox/tvwebbrowser/service/downloads/stream/StreamMuxer.kt" />
+    </issue>
+    <issue id="UnsafeOptInUsageError" message="This declaration is opt-in and its usage should be marked with `@androidx.media3.common.util.UnstableApi` or `@OptIn(markerClass = androidx.media3.common.util.UnstableApi.class)`" errorLine1="                    MatroskaExtractor(SubtitleParser.Factory.UNSUPPORTED) to true)" errorLine2="                    ~~~~~~~~~~~~~~~~~">
+        <location file="src/main/java/com/phlox/tvwebbrowser/service/downloads/stream/StreamMuxer.kt" />
+    </issue>
+    <issue id="UnsafeOptInUsageError" message="This declaration is opt-in and its usage should be marked with `@androidx.media3.common.util.UnstableApi` or `@OptIn(markerClass = androidx.media3.common.util.UnstableApi.class)`" errorLine1="                    MatroskaExtractor(SubtitleParser.Factory.UNSUPPORTED) to true)" errorLine2="                                                             ~~~~~~~~~~~">
+        <location file="src/main/java/com/phlox/tvwebbrowser/service/downloads/stream/StreamMuxer.kt" />
+    </issue>
+    <issue id="UnsafeOptInUsageError" message="This declaration is opt-in and its usage should be marked with `@androidx.media3.common.util.UnstableApi` or `@OptIn(markerClass = androidx.media3.common.util.UnstableApi.class)`" errorLine1="                    candidate.sniff(input)" errorLine2="                              ~~~~~">
+        <location file="src/main/java/com/phlox/tvwebbrowser/service/downloads/stream/StreamMuxer.kt" />
+    </issue>
+    <issue id="UnsafeOptInUsageError" message="This declaration is opt-in and its usage should be marked with `@androidx.media3.common.util.UnstableApi` or `@OptIn(markerClass = androidx.media3.common.util.UnstableApi.class)`" errorLine1="                input.resetPeekPosition()" errorLine2="                      ~~~~~~~~~~~~~~~~~">
+        <location file="src/main/java/com/phlox/tvwebbrowser/service/downloads/stream/StreamMuxer.kt" />
+    </issue>
+    <issue id="UnsafeOptInUsageError" message="This declaration is opt-in and its usage should be marked with `@androidx.media3.common.util.UnstableApi` or `@OptIn(markerClass = androidx.media3.common.util.UnstableApi.class)`" errorLine1="            candidates.forEach { if (it.first !== extractor) it.first.release() }" errorLine2="                                                                      ~~~~~~~">
+        <location file="src/main/java/com/phlox/tvwebbrowser/service/downloads/stream/StreamMuxer.kt" />
+    </issue>
+    <issue id="UnsafeOptInUsageError" message="This declaration is opt-in and its usage should be marked with `@androidx.media3.common.util.UnstableApi` or `@OptIn(markerClass = androidx.media3.common.util.UnstableApi.class)`" errorLine1="            extractor.init(this)" errorLine2="                      ~~~~">
+        <location file="src/main/java/com/phlox/tvwebbrowser/service/downloads/stream/StreamMuxer.kt" />
+    </issue>
+    <issue id="UnsafeOptInUsageError" message="This declaration is opt-in and its usage should be marked with `@androidx.media3.common.util.UnstableApi` or `@OptIn(markerClass = androidx.media3.common.util.UnstableApi.class)`" errorLine1="        private fun fragmentedMp4(adjuster: TimestampAdjuster) =" errorLine2="                                            ~~~~~~~~~~~~~~~~~">
+        <location file="src/main/java/com/phlox/tvwebbrowser/service/downloads/stream/StreamMuxer.kt" />
+    </issue>
+    <issue id="UnsafeOptInUsageError" message="This declaration is opt-in and its usage should be marked with `@androidx.media3.common.util.UnstableApi` or `@OptIn(markerClass = androidx.media3.common.util.UnstableApi.class)`" errorLine1="            FragmentedMp4Extractor(SubtitleParser.Factory.UNSUPPORTED, 0, adjuster, null, emptyList(), null)" errorLine2="            ~~~~~~~~~~~~~~~~~~~~~~">
+        <location file="src/main/java/com/phlox/tvwebbrowser/service/downloads/stream/StreamMuxer.kt" />
+    </issue>
+    <issue id="UnsafeOptInUsageError" message="This declaration is opt-in and its usage should be marked with `@androidx.media3.common.util.UnstableApi` or `@OptIn(markerClass = androidx.media3.common.util.UnstableApi.class)`" errorLine1="            FragmentedMp4Extractor(SubtitleParser.Factory.UNSUPPORTED, 0, adjuster, null, emptyList(), null)" errorLine2="                                                          ~~~~~~~~~~~">
+        <location file="src/main/java/com/phlox/tvwebbrowser/service/downloads/stream/StreamMuxer.kt" />
+    </issue>
+    <issue id="UnsafeOptInUsageError" message="This declaration is opt-in and its usage should be marked with `@androidx.media3.common.util.UnstableApi` or `@OptIn(markerClass = androidx.media3.common.util.UnstableApi.class)`" errorLine1="        private fun ts(adjuster: TimestampAdjuster) =" errorLine2="                                 ~~~~~~~~~~~~~~~~~">
+        <location file="src/main/java/com/phlox/tvwebbrowser/service/downloads/stream/StreamMuxer.kt" />
+    </issue>
+    <issue id="UnsafeOptInUsageError" message="This declaration is opt-in and its usage should be marked with `@androidx.media3.common.util.UnstableApi` or `@OptIn(markerClass = androidx.media3.common.util.UnstableApi.class)`" errorLine1="            TsExtractor(TsExtractor.MODE_SINGLE_PMT, 0, SubtitleParser.Factory.UNSUPPORTED, adjuster," errorLine2="            ~~~~~~~~~~~">
+        <location file="src/main/java/com/phlox/tvwebbrowser/service/downloads/stream/StreamMuxer.kt" />
+    </issue>
+    <issue id="UnsafeOptInUsageError" message="This declaration is opt-in and its usage should be marked with `@androidx.media3.common.util.UnstableApi` or `@OptIn(markerClass = androidx.media3.common.util.UnstableApi.class)`" errorLine1="            TsExtractor(TsExtractor.MODE_SINGLE_PMT, 0, SubtitleParser.Factory.UNSUPPORTED, adjuster," errorLine2="                                    ~~~~~~~~~~~~~~~">
+        <location file="src/main/java/com/phlox/tvwebbrowser/service/downloads/stream/StreamMuxer.kt" />
+    </issue>
+    <issue id="UnsafeOptInUsageError" message="This declaration is opt-in and its usage should be marked with `@androidx.media3.common.util.UnstableApi` or `@OptIn(markerClass = androidx.media3.common.util.UnstableApi.class)`" errorLine1="            TsExtractor(TsExtractor.MODE_SINGLE_PMT, 0, SubtitleParser.Factory.UNSUPPORTED, adjuster," errorLine2="                                                                               ~~~~~~~~~~~">
+        <location file="src/main/java/com/phlox/tvwebbrowser/service/downloads/stream/StreamMuxer.kt" />
+    </issue>
+    <issue id="UnsafeOptInUsageError" message="This declaration is opt-in and its usage should be marked with `@androidx.media3.common.util.UnstableApi` or `@OptIn(markerClass = androidx.media3.common.util.UnstableApi.class)`" errorLine1="                DefaultTsPayloadReaderFactory(DefaultTsPayloadReaderFactory.FLAG_IGNORE_SPLICE_INFO_STREAM)," errorLine2="                ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~">
+        <location file="src/main/java/com/phlox/tvwebbrowser/service/downloads/stream/StreamMuxer.kt" />
+    </issue>
+    <issue id="UnsafeOptInUsageError" message="This declaration is opt-in and its usage should be marked with `@androidx.media3.common.util.UnstableApi` or `@OptIn(markerClass = androidx.media3.common.util.UnstableApi.class)`" errorLine1="                DefaultTsPayloadReaderFactory(DefaultTsPayloadReaderFactory.FLAG_IGNORE_SPLICE_INFO_STREAM)," errorLine2="                                                                            ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~">
+        <location file="src/main/java/com/phlox/tvwebbrowser/service/downloads/stream/StreamMuxer.kt" />
+    </issue>
+    <issue id="UnsafeOptInUsageError" message="This declaration is opt-in and its usage should be marked with `@androidx.media3.common.util.UnstableApi` or `@OptIn(markerClass = androidx.media3.common.util.UnstableApi.class)`" errorLine1="                TsExtractor.DEFAULT_TIMESTAMP_SEARCH_BYTES)" errorLine2="                            ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~">
+        <location file="src/main/java/com/phlox/tvwebbrowser/service/downloads/stream/StreamMuxer.kt" />
+    </issue>
+    <issue id="UnsafeOptInUsageError" message="This declaration is opt-in and its usage should be marked with `@androidx.media3.common.util.UnstableApi` or `@OptIn(markerClass = androidx.media3.common.util.UnstableApi.class)`" errorLine1="            when (extractor.read(input, position)) {" errorLine2="                            ~~~~">
+        <location file="src/main/java/com/phlox/tvwebbrowser/service/downloads/stream/StreamMuxer.kt" />
+    </issue>
+    <issue id="UnsafeOptInUsageError" message="This declaration is opt-in and its usage should be marked with `@androidx.media3.common.util.UnstableApi` or `@OptIn(markerClass = androidx.media3.common.util.UnstableApi.class)`" errorLine1="                Extractor.RESULT_END_OF_INPUT -&gt; ended = true" errorLine2="                          ~~~~~~~~~~~~~~~~~~~">
+        <location file="src/main/java/com/phlox/tvwebbrowser/service/downloads/stream/StreamMuxer.kt" />
+    </issue>
+    <issue id="UnsafeOptInUsageError" message="This declaration is opt-in and its usage should be marked with `@androidx.media3.common.util.UnstableApi` or `@OptIn(markerClass = androidx.media3.common.util.UnstableApi.class)`" errorLine1="                Extractor.RESULT_SEEK -&gt; throw FormatException(&quot;The stream asks to seek&quot;)" errorLine2="                          ~~~~~~~~~~~">
+        <location file="src/main/java/com/phlox/tvwebbrowser/service/downloads/stream/StreamMuxer.kt" />
+    </issue>
+    <issue id="UnsafeOptInUsageError" message="This declaration is opt-in and its usage should be marked with `@androidx.media3.common.util.UnstableApi` or `@OptIn(markerClass = androidx.media3.common.util.UnstableApi.class)`" errorLine1="        fun release() = extractor.release()" errorLine2="                                  ~~~~~~~">
+        <location file="src/main/java/com/phlox/tvwebbrowser/service/downloads/stream/StreamMuxer.kt" />
+    </issue>
+    <issue id="UnsafeOptInUsageError" message="This declaration is opt-in and its usage should be marked with `@androidx.media3.common.util.UnstableApi` or `@OptIn(markerClass = androidx.media3.common.util.UnstableApi.class)`" errorLine1="        override fun track(id: Int, type: Int): TrackOutput {" errorLine2="                     ~~~~~">
+        <location file="src/main/java/com/phlox/tvwebbrowser/service/downloads/stream/StreamMuxer.kt" />
+    </issue>
+    <issue id="UnsafeOptInUsageError" message="This declaration is opt-in and its usage should be marked with `@androidx.media3.common.util.UnstableApi` or `@OptIn(markerClass = androidx.media3.common.util.UnstableApi.class)`" errorLine1="        override fun track(id: Int, type: Int): TrackOutput {" errorLine2="                                                ~~~~~~~~~~~">
+        <location file="src/main/java/com/phlox/tvwebbrowser/service/downloads/stream/StreamMuxer.kt" />
+    </issue>
+    <issue id="UnsafeOptInUsageError" message="This declaration is opt-in and its usage should be marked with `@androidx.media3.common.util.UnstableApi` or `@OptIn(markerClass = androidx.media3.common.util.UnstableApi.class)`" errorLine1="        override fun endTracks() {" errorLine2="                     ~~~~~~~~~">
+        <location file="src/main/java/com/phlox/tvwebbrowser/service/downloads/stream/StreamMuxer.kt" />
+    </issue>
+    <issue id="UnsafeOptInUsageError" message="This declaration is opt-in and its usage should be marked with `@androidx.media3.common.util.UnstableApi` or `@OptIn(markerClass = androidx.media3.common.util.UnstableApi.class)`" errorLine1="        override fun seekMap(seekMap: SeekMap) {}" errorLine2="                     ~~~~~~~">
+        <location file="src/main/java/com/phlox/tvwebbrowser/service/downloads/stream/StreamMuxer.kt" />
+    </issue>
+    <issue id="UnsafeOptInUsageError" message="This declaration is opt-in and its usage should be marked with `@androidx.media3.common.util.UnstableApi` or `@OptIn(markerClass = androidx.media3.common.util.UnstableApi.class)`" errorLine1="        override fun seekMap(seekMap: SeekMap) {}" errorLine2="                                      ~~~~~~~">
+        <location file="src/main/java/com/phlox/tvwebbrowser/service/downloads/stream/StreamMuxer.kt" />
+    </issue>
+    <issue id="UnsafeOptInUsageError" message="This declaration is opt-in and its usage should be marked with `@androidx.media3.common.util.UnstableApi` or `@OptIn(markerClass = androidx.media3.common.util.UnstableApi.class)`" errorLine1="            queue.addLast(Sample(type, data, BufferInfo(timeUs + addedTimeUs, data.remaining(), flags and C.BUFFER_FLAG_KEY_FRAME)))" errorLine2="                                             ~~~~~~~~~~">
+        <location file="src/main/java/com/phlox/tvwebbrowser/service/downloads/stream/StreamMuxer.kt" />
+    </issue>
+    <issue id="UnsafeOptInUsageError" message="This declaration is opt-in and its usage should be marked with `@androidx.media3.common.util.UnstableApi` or `@OptIn(markerClass = androidx.media3.common.util.UnstableApi.class)`" errorLine1="            queue.addLast(Sample(type, data, BufferInfo(timeUs + addedTimeUs, data.remaining(), flags and C.BUFFER_FLAG_KEY_FRAME)))" errorLine2="                                                                                                            ~~~~~~~~~~~~~~~~~~~~~">
+        <location file="src/main/java/com/phlox/tvwebbrowser/service/downloads/stream/StreamMuxer.kt" />
+    </issue>
+    <issue id="UnsafeOptInUsageError" message="This declaration is opt-in and its usage should be marked with `@androidx.media3.common.util.UnstableApi` or `@OptIn(markerClass = androidx.media3.common.util.UnstableApi.class)`" errorLine1="    private inner class SampleOutput(val type: Int, private val reader: SourceReader) : TrackOutput {" errorLine2="                                                                                        ~~~~~~~~~~~">
+        <location file="src/main/java/com/phlox/tvwebbrowser/service/downloads/stream/StreamMuxer.kt" />
+    </issue>
+    <issue id="UnsafeOptInUsageError" message="This declaration is opt-in and its usage should be marked with `@androidx.media3.common.util.UnstableApi` or `@OptIn(markerClass = androidx.media3.common.util.UnstableApi.class)`" errorLine1="        override fun format(format: Format) {" errorLine2="                     ~~~~~~">
+        <location file="src/main/java/com/phlox/tvwebbrowser/service/downloads/stream/StreamMuxer.kt" />
+    </issue>
+    <issue id="UnsafeOptInUsageError" message="This declaration is opt-in and its usage should be marked with `@androidx.media3.common.util.UnstableApi` or `@OptIn(markerClass = androidx.media3.common.util.UnstableApi.class)`" errorLine1="        override fun sampleData(input: DataReader, length: Int, allowEndOfInput: Boolean, sampleDataPart: Int): Int {" errorLine2="                     ~~~~~~~~~~">
+        <location file="src/main/java/com/phlox/tvwebbrowser/service/downloads/stream/StreamMuxer.kt" />
+    </issue>
+    <issue id="UnsafeOptInUsageError" message="This declaration is opt-in and its usage should be marked with `@androidx.media3.common.util.UnstableApi` or `@OptIn(markerClass = androidx.media3.common.util.UnstableApi.class)`" errorLine1="        override fun sampleData(input: DataReader, length: Int, allowEndOfInput: Boolean, sampleDataPart: Int): Int {" errorLine2="                                       ~~~~~~~~~~">
+        <location file="src/main/java/com/phlox/tvwebbrowser/service/downloads/stream/StreamMuxer.kt" />
+    </issue>
+    <issue id="UnsafeOptInUsageError" message="This declaration is opt-in and its usage should be marked with `@androidx.media3.common.util.UnstableApi` or `@OptIn(markerClass = androidx.media3.common.util.UnstableApi.class)`" errorLine1="            val count = input.read(buffer, this.length, length)" errorLine2="                              ~~~~">
+        <location file="src/main/java/com/phlox/tvwebbrowser/service/downloads/stream/StreamMuxer.kt" />
+    </issue>
+    <issue id="UnsafeOptInUsageError" message="This declaration is opt-in and its usage should be marked with `@androidx.media3.common.util.UnstableApi` or `@OptIn(markerClass = androidx.media3.common.util.UnstableApi.class)`" errorLine1="            if (count == C.RESULT_END_OF_INPUT) {" errorLine2="                           ~~~~~~~~~~~~~~~~~~~">
+        <location file="src/main/java/com/phlox/tvwebbrowser/service/downloads/stream/StreamMuxer.kt" />
+    </issue>
+    <issue id="UnsafeOptInUsageError" message="This declaration is opt-in and its usage should be marked with `@androidx.media3.common.util.UnstableApi` or `@OptIn(markerClass = androidx.media3.common.util.UnstableApi.class)`" errorLine1="                if (allowEndOfInput) return C.RESULT_END_OF_INPUT" errorLine2="                                              ~~~~~~~~~~~~~~~~~~~">
+        <location file="src/main/java/com/phlox/tvwebbrowser/service/downloads/stream/StreamMuxer.kt" />
+    </issue>
+    <issue id="UnsafeOptInUsageError" message="This declaration is opt-in and its usage should be marked with `@androidx.media3.common.util.UnstableApi` or `@OptIn(markerClass = androidx.media3.common.util.UnstableApi.class)`" errorLine1="        override fun sampleData(data: ParsableByteArray, length: Int, sampleDataPart: Int) {" errorLine2="                     ~~~~~~~~~~">
+        <location file="src/main/java/com/phlox/tvwebbrowser/service/downloads/stream/StreamMuxer.kt" />
+    </issue>
+    <issue id="UnsafeOptInUsageError" message="This declaration is opt-in and its usage should be marked with `@androidx.media3.common.util.UnstableApi` or `@OptIn(markerClass = androidx.media3.common.util.UnstableApi.class)`" errorLine1="        override fun sampleData(data: ParsableByteArray, length: Int, sampleDataPart: Int) {" errorLine2="                                      ~~~~~~~~~~~~~~~~~">
+        <location file="src/main/java/com/phlox/tvwebbrowser/service/downloads/stream/StreamMuxer.kt" />
+    </issue>
+    <issue id="UnsafeOptInUsageError" message="This declaration is opt-in and its usage should be marked with `@androidx.media3.common.util.UnstableApi` or `@OptIn(markerClass = androidx.media3.common.util.UnstableApi.class)`" errorLine1="            data.readBytes(buffer, this.length, length)" errorLine2="                 ~~~~~~~~~">
+        <location file="src/main/java/com/phlox/tvwebbrowser/service/downloads/stream/StreamMuxer.kt" />
+    </issue>
+    <issue id="UnsafeOptInUsageError" message="This declaration is opt-in and its usage should be marked with `@androidx.media3.common.util.UnstableApi` or `@OptIn(markerClass = androidx.media3.common.util.UnstableApi.class)`" errorLine1="        override fun sampleMetadata(timeUs: Long, flags: Int, size: Int, offset: Int, cryptoData: TrackOutput.CryptoData?) {" errorLine2="                     ~~~~~~~~~~~~~~">
+        <location file="src/main/java/com/phlox/tvwebbrowser/service/downloads/stream/StreamMuxer.kt" />
+    </issue>
+    <issue id="UnsafeOptInUsageError" message="This declaration is opt-in and its usage should be marked with `@androidx.media3.common.util.UnstableApi` or `@OptIn(markerClass = androidx.media3.common.util.UnstableApi.class)`" errorLine1="        override fun sampleMetadata(timeUs: Long, flags: Int, size: Int, offset: Int, cryptoData: TrackOutput.CryptoData?) {" errorLine2="                                                                                                  ~~~~~~~~~~~~~~~~~~~~~~~">
+        <location file="src/main/java/com/phlox/tvwebbrowser/service/downloads/stream/StreamMuxer.kt" />
+    </issue>
+    <issue id="UnsafeOptInUsageError" message="This declaration is opt-in and its usage should be marked with `@androidx.media3.common.util.UnstableApi` or `@OptIn(markerClass = androidx.media3.common.util.UnstableApi.class)`" errorLine1="    private object IgnoredOutput : TrackOutput {" errorLine2="                                   ~~~~~~~~~~~">
+        <location file="src/main/java/com/phlox/tvwebbrowser/service/downloads/stream/StreamMuxer.kt" />
+    </issue>
+    <issue id="UnsafeOptInUsageError" message="This declaration is opt-in and its usage should be marked with `@androidx.media3.common.util.UnstableApi` or `@OptIn(markerClass = androidx.media3.common.util.UnstableApi.class)`" errorLine1="        override fun format(format: Format) {}" errorLine2="                     ~~~~~~">
+        <location file="src/main/java/com/phlox/tvwebbrowser/service/downloads/stream/StreamMuxer.kt" />
+    </issue>
+    <issue id="UnsafeOptInUsageError" message="This declaration is opt-in and its usage should be marked with `@androidx.media3.common.util.UnstableApi` or `@OptIn(markerClass = androidx.media3.common.util.UnstableApi.class)`" errorLine1="        override fun sampleData(input: DataReader, length: Int, allowEndOfInput: Boolean, sampleDataPart: Int): Int {" errorLine2="                     ~~~~~~~~~~">
+        <location file="src/main/java/com/phlox/tvwebbrowser/service/downloads/stream/StreamMuxer.kt" />
+    </issue>
+    <issue id="UnsafeOptInUsageError" message="This declaration is opt-in and its usage should be marked with `@androidx.media3.common.util.UnstableApi` or `@OptIn(markerClass = androidx.media3.common.util.UnstableApi.class)`" errorLine1="        override fun sampleData(input: DataReader, length: Int, allowEndOfInput: Boolean, sampleDataPart: Int): Int {" errorLine2="                                       ~~~~~~~~~~">
+        <location file="src/main/java/com/phlox/tvwebbrowser/service/downloads/stream/StreamMuxer.kt" />
+    </issue>
+    <issue id="UnsafeOptInUsageError" message="This declaration is opt-in and its usage should be marked with `@androidx.media3.common.util.UnstableApi` or `@OptIn(markerClass = androidx.media3.common.util.UnstableApi.class)`" errorLine1="            val count = input.read(skip, 0, minOf(length, skip.size))" errorLine2="                              ~~~~">
+        <location file="src/main/java/com/phlox/tvwebbrowser/service/downloads/stream/StreamMuxer.kt" />
+    </issue>
+    <issue id="UnsafeOptInUsageError" message="This declaration is opt-in and its usage should be marked with `@androidx.media3.common.util.UnstableApi` or `@OptIn(markerClass = androidx.media3.common.util.UnstableApi.class)`" errorLine1="            if (count == C.RESULT_END_OF_INPUT &amp;&amp; !allowEndOfInput) throw EOFException()" errorLine2="                           ~~~~~~~~~~~~~~~~~~~">
+        <location file="src/main/java/com/phlox/tvwebbrowser/service/downloads/stream/StreamMuxer.kt" />
+    </issue>
+    <issue id="UnsafeOptInUsageError" message="This declaration is opt-in and its usage should be marked with `@androidx.media3.common.util.UnstableApi` or `@OptIn(markerClass = androidx.media3.common.util.UnstableApi.class)`" errorLine1="        override fun sampleData(data: ParsableByteArray, length: Int, sampleDataPart: Int) = data.skipBytes(length)" errorLine2="                     ~~~~~~~~~~">
+        <location file="src/main/java/com/phlox/tvwebbrowser/service/downloads/stream/StreamMuxer.kt" />
+    </issue>
+    <issue id="UnsafeOptInUsageError" message="This declaration is opt-in and its usage should be marked with `@androidx.media3.common.util.UnstableApi` or `@OptIn(markerClass = androidx.media3.common.util.UnstableApi.class)`" errorLine1="        override fun sampleData(data: ParsableByteArray, length: Int, sampleDataPart: Int) = data.skipBytes(length)" errorLine2="                                      ~~~~~~~~~~~~~~~~~">
+        <location file="src/main/java/com/phlox/tvwebbrowser/service/downloads/stream/StreamMuxer.kt" />
+    </issue>
+    <issue id="UnsafeOptInUsageError" message="This declaration is opt-in and its usage should be marked with `@androidx.media3.common.util.UnstableApi` or `@OptIn(markerClass = androidx.media3.common.util.UnstableApi.class)`" errorLine1="        override fun sampleData(data: ParsableByteArray, length: Int, sampleDataPart: Int) = data.skipBytes(length)" errorLine2="                                                                                                  ~~~~~~~~~">
+        <location file="src/main/java/com/phlox/tvwebbrowser/service/downloads/stream/StreamMuxer.kt" />
+    </issue>
+    <issue id="UnsafeOptInUsageError" message="This declaration is opt-in and its usage should be marked with `@androidx.media3.common.util.UnstableApi` or `@OptIn(markerClass = androidx.media3.common.util.UnstableApi.class)`" errorLine1="        override fun sampleMetadata(timeUs: Long, flags: Int, size: Int, offset: Int, cryptoData: TrackOutput.CryptoData?) {}" errorLine2="                     ~~~~~~~~~~~~~~">
+        <location file="src/main/java/com/phlox/tvwebbrowser/service/downloads/stream/StreamMuxer.kt" />
+    </issue>
+    <issue id="UnsafeOptInUsageError" message="This declaration is opt-in and its usage should be marked with `@androidx.media3.common.util.UnstableApi` or `@OptIn(markerClass = androidx.media3.common.util.UnstableApi.class)`" errorLine1="        override fun sampleMetadata(timeUs: Long, flags: Int, size: Int, offset: Int, cryptoData: TrackOutput.CryptoData?) {}" errorLine2="                                                                                                  ~~~~~~~~~~~~~~~~~~~~~~~">
+        <location file="src/main/java/com/phlox/tvwebbrowser/service/downloads/stream/StreamMuxer.kt" />
+    </issue>
+    <issue id="UnsafeOptInUsageError" message="This declaration is opt-in and its usage should be marked with `@androidx.media3.common.util.UnstableApi` or `@OptIn(markerClass = androidx.media3.common.util.UnstableApi.class)`" errorLine1="    private class InputReader(private val input: InputStream) : DataReader {" errorLine2="                                                                ~~~~~~~~~~">
+        <location file="src/main/java/com/phlox/tvwebbrowser/service/downloads/stream/StreamMuxer.kt" />
+    </issue>
+    <issue id="UnsafeOptInUsageError" message="This declaration is opt-in and its usage should be marked with `@androidx.media3.common.util.UnstableApi` or `@OptIn(markerClass = androidx.media3.common.util.UnstableApi.class)`" errorLine1="        override fun read(buffer: ByteArray, offset: Int, length: Int): Int {" errorLine2="                     ~~~~">
+        <location file="src/main/java/com/phlox/tvwebbrowser/service/downloads/stream/StreamMuxer.kt" />
+    </issue>
+    <issue id="UnsafeOptInUsageError" message="This declaration is opt-in and its usage should be marked with `@androidx.media3.common.util.UnstableApi` or `@OptIn(markerClass = androidx.media3.common.util.UnstableApi.class)`" errorLine1="            return if (count &lt; 0) C.RESULT_END_OF_INPUT else count" errorLine2="                                    ~~~~~~~~~~~~~~~~~~~">
+        <location file="src/main/java/com/phlox/tvwebbrowser/service/downloads/stream/StreamMuxer.kt" />
+    </issue>
+    <issue id="UnsafeOptInUsageError" message="This declaration is opt-in and its usage should be marked with `@androidx.media3.common.util.UnstableApi` or `@OptIn(markerClass = androidx.media3.common.util.UnstableApi.class)`" errorLine1="        } catch (e: androidx.media3.common.ParserException) {" errorLine2="                    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~">
+        <location file="src/main/java/com/phlox/tvwebbrowser/service/downloads/stream/VideoStreamDownloadTask.kt" />
+    </issue>
+    <issue id="UnsafeOptInUsageError" message="This declaration is opt-in and its usage should be marked with `@androidx.media3.common.util.UnstableApi` or `@OptIn(markerClass = androidx.media3.common.util.UnstableApi.class)`" errorLine1="            throw DownloadErrorException(Download.Error.FORMAT, e.message)" errorLine2="                                                                  ~~~~~~~">
+        <location file="src/main/java/com/phlox/tvwebbrowser/service/downloads/stream/VideoStreamDownloadTask.kt" />
+    </issue>
+    <issue id="UnsafeOptInUsageError" message="This declaration is opt-in and its usage should be marked with `@androidx.media3.common.util.UnstableApi` or `@OptIn(markerClass = androidx.media3.common.util.UnstableApi.class)`" errorLine1="        } catch (e: MuxerException) {" errorLine2="                    ~~~~~~~~~~~~~~">
+        <location file="src/main/java/com/phlox/tvwebbrowser/service/downloads/stream/VideoStreamDownloadTask.kt" />
+    </issue>
+    <issue id="UseAppTint" message="Must use `app:tint` instead of `android:tint`" errorLine1="      android:tint=&quot;?attr/tbColorDsOnToast&quot;" errorLine2="      ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~">
+        <location file="src/main/res/layout/view_phone_snackbar.xml" />
+    </issue>
+    <issue id="MissingQuantity" message="For locale &quot;iw&quot; (Hebrew) the following quantity should also be defined: `two` (e.g. &quot;שנתיים&quot;)" errorLine1="    &lt;plurals name=&quot;settings_kids_site_count&quot;&gt;" errorLine2="    ^">
+        <location file="src/main/res/values-iw/strings.xml" />
+    </issue>
+    <issue id="ImpliedQuantity" message="The quantity `'one'` matches more than one specific number in this locale (0, 1), but the message did not include a formatting argument (such as `%d`). This is usually an internationalization error. See full issue explanation for more." errorLine1="    &lt;item quantity=&quot;one&quot;&gt;بارگیری در حال انجام یا متوقف‌شده می‌ماند.&lt;/item&gt;" errorLine2="    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~">
+        <location file="src/main/res/values-fa/strings.xml" />
+    </issue>
+</issues>

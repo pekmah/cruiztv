@@ -29,6 +29,9 @@ interface BrowserShell {
     /** The content of the activity */
     val root: View
 
+    /** While the TV launcher has focus, browser shortcuts and startup navigation wait. */
+    val launcherVisible: Boolean get() = false
+
     /** Holds the engine views of the tabs */
     val tabsContainer: ViewGroup
 

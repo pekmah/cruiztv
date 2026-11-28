@@ -1,0 +1,11 @@
+<resources>
+    <string name="cruiz_home">主页</string>
+    <string name="cruiz_empty">没有已保存的来源</string>
+    <string name="cruiz_empty_hint">打开网站即可开始浏览。</string>
+    <string name="cruiz_open_url">打开网址</string>
+    <string name="cruiz_reopen">重新打开上次的页面</string>
+    <string name="cruiz_resume">返回页面</string>
+    <string name="cruiz_invalid">请输入完整的 HTTP 或 HTTPS 地址，不含用户名或密码。</string>
+    <string name="cruiz_http">此 HTTP 连接未加密。</string>
+    <string name="cruiz_source_credit">CruizTV 使用了 TV Bro 的源代码</string>
+</resources>

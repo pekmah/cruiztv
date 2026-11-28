@@ -1,5 +1,11 @@
 package com.phlox.tvwebbrowser.activity.main
 
+import android.widget.FrameLayout
+import androidx.compose.ui.platform.ComposeView
+import androidx.compose.runtime.getValue
+import androidx.compose.runtime.mutableStateOf
+import androidx.compose.runtime.setValue
+import com.cruizp.tv.feature.home.CruizLauncher
 import android.net.Uri
 import com.phlox.tvwebbrowser.webengine.WebEngineFactory
 import android.Manifest
@@ -93,7 +99,11 @@ import kotlinx.coroutines.launch
  * The TV look: the bar above the page (its row of buttons and the address, and the tabs; opened and
  * closed with Back), its panels and menus, and the virtual cursor.
  */
-class TvShell(private val host: BrowserShell.Host) : BrowserShell, ActionBar.Callback {
+class TvShell(
+    private val host: BrowserShell.Host,
+    private val dashboardEnabled: Boolean,
+    startOnDashboard: Boolean,
+) : BrowserShell, ActionBar.Callback {
     companion object {
         private val TAG = TvShell::class.java.simpleName
     }
@@ -107,7 +117,34 @@ class TvShell(private val host: BrowserShell.Host) : BrowserShell, ActionBar.Cal
     private val uiHandler = Handler(Looper.getMainLooper())
     private val vb = ActivityMainBinding.inflate(activity.layoutInflater)
 
-    override val root: View get() = vb.root
+    private var dashboardShowing by mutableStateOf(dashboardEnabled && startOnDashboard)
+    private var launcherReady by mutableStateOf(false)
+    private val hasLivePage get() = currentEngine?.getView()?.isAttachedToWindow == true
+    private var focusResume = false
+    private val dashboardBack = object : OnBackPressedCallback(dashboardShowing) {
+        override fun handleOnBackPressed() = host.closeWindow()
+    }
+    private val launcher = ComposeView(activity)
+    override val root = FrameLayout(activity).apply {
+        addView(vb.root)
+        addView(launcher)
+    }
+    override val launcherVisible get() = dashboardShowing
+
+    private fun displayDashboard(show: Boolean) {
+        dashboardShowing = show
+        dashboardBack.isEnabled = show
+        vb.root.descendantFocusability = if (show) ViewGroup.FOCUS_BLOCK_DESCENDANTS else ViewGroup.FOCUS_BEFORE_DESCENDANTS
+        vb.root.isVisible = !show
+        launcher.isVisible = show
+    }
+
+    private fun returnToDashboard() {
+        currentEngine?.mediaPlayback?.pausePlayback()
+        hideMenuOverlay()
+        displayDashboard(true)
+    }
+
     override val tabsContainer: ViewGroup get() = vb.flWebViewContainer
     override val screenOrientation: Int get() = ActivityInfo.SCREEN_ORIENTATION_SENSOR_LANDSCAPE
 
@@ -387,6 +424,7 @@ class TvShell(private val host: BrowserShell.Host) : BrowserShell, ActionBar.Cal
 
     override fun showPictureInPicturePlayer(): Boolean {
         val player = PictureInPicturePlayback.takeBack() ?: return true
+        if (dashboardShowing) showPage()
         coverPageWithPlayer()
         val video = player.state.value?.video
         val state = controller.currentTabState.value
@@ -472,6 +510,7 @@ class TvShell(private val host: BrowserShell.Host) : BrowserShell, ActionBar.Cal
 
     override fun showAllDownloads(focusId: Long?) {
         if (!policy.downloads) return
+        if (dashboardShowing) showPage()
         vb.vDownloadsPanel.hide()
         vb.vDownloadsScreen.show(focusId)
     }
@@ -558,6 +597,9 @@ class TvShell(private val host: BrowserShell.Host) : BrowserShell, ActionBar.Cal
             PopupMenuView.Item(R.drawable.ic_search, activity.getString(R.string.find_in_page)) { showFindInPage() },
             PopupMenuView.Item(R.drawable.ic_history, activity.getString(R.string.history)) { showHistory() }
         )
+        if (dashboardEnabled) {
+            items.add(0, PopupMenuView.Item(R.drawable.ic_home, activity.getString(R.string.cruiz_home), action = ::returnToDashboard))
+        }
         if (policy.sendToTv) {
             items += PopupMenuView.Item(R.drawable.ic_devices, activity.getString(R.string.send_title)) { showSendScreen() }
         }
@@ -772,7 +814,7 @@ class TvShell(private val host: BrowserShell.Host) : BrowserShell, ActionBar.Cal
     })
 
     /** Something covers the page (the hint waits): the bar, a panel, menu or screen, the player, fullscreen */
-    private fun isPageCovered(): Boolean = fullscreen || vb.rlActionBar.isVisible ||
+    private fun isPageCovered(): Boolean = dashboardShowing || fullscreen || vb.rlActionBar.isVisible ||
             !activity.lifecycle.currentState.isAtLeast(Lifecycle.State.RESUMED) ||
             listOf(vb.vFindBar, vb.vSitePanel, vb.vTabMenu, vb.vPopupMenu, vb.vBookmarksPanel, vb.vDownloadsPanel, vb.vVideosPanel,
                 vb.vDownloadsScreen, vb.vHistoryScreen, vb.vSendScreen, vb.vSettingsScreen, vb.vPlayerScreen, vb.vVideoChoice,
@@ -1079,6 +1121,7 @@ class TvShell(private val host: BrowserShell.Host) : BrowserShell, ActionBar.Cal
     }
 
     private fun focusPage() {
+        if (dashboardShowing) return
         controller.currentTab.value?.webEngine?.getView()?.requestFocus()
     }
 
@@ -1106,6 +1149,30 @@ class TvShell(private val host: BrowserShell.Host) : BrowserShell, ActionBar.Cal
 
     //after the listeners: properties are initialized in their order
     init {
+        displayDashboard(dashboardShowing)
+        launcher.setContent {
+            if (dashboardShowing) {
+                CruizLauncher(ready = launcherReady,
+                    canResume = launcherReady && controller.tabsStates.isNotEmpty(),
+                    live = hasLivePage,
+                    focusResume = focusResume,
+                    onOpen = { url ->
+                        focusResume = false
+                        if (!hasLivePage) {
+                            host.openInNewTab(url, controller.tabsStates.size)
+                        } else {
+                            showPage()
+                            host.navigate(url)
+                        }
+                    },
+                    onResume = {
+                        focusResume = true
+                        showPage()
+                        if (!hasLivePage) controller.selectStartTab()
+                        focusPage()
+                    })
+            }
+        }
         vb.ivMiniatures.visibility = View.INVISIBLE
         vb.rlActionBar.visibility = View.INVISIBLE
         vb.progressBar.visibility = View.GONE
@@ -1187,7 +1254,7 @@ class TvShell(private val host: BrowserShell.Host) : BrowserShell, ActionBar.Cal
 
     override fun showBusy(busy: Boolean) {
         vb.progressBarGeneric.visibility = if (busy) View.VISIBLE else View.GONE
-        if (busy) {
+        if (busy && !dashboardShowing) {
             vb.progressBarGeneric.requestFocus()
         }
     }
@@ -1195,9 +1262,10 @@ class TvShell(private val host: BrowserShell.Host) : BrowserShell, ActionBar.Cal
     override fun onTabViewCreated(tab: BrowserTab) {}
 
     override fun onTabsLoaded() {
+        launcherReady = true
         val currentTab = controller.currentTab.value
         //a restored tab has the url the alias loaded
-        if (currentTab == null || HomePageUrl.isHomePage(currentTab.url, AppContext.provideConfig())) {
+        if (!dashboardShowing && (currentTab == null || HomePageUrl.isHomePage(currentTab.url, AppContext.provideConfig()))) {
             showMenuOverlay()
         }
         val texts = pendingTexts.toList()
@@ -1219,6 +1287,10 @@ class TvShell(private val host: BrowserShell.Host) : BrowserShell, ActionBar.Cal
     }
 
     override fun showPage() {
+        if (dashboardShowing) {
+            displayDashboard(false)
+            focusPage()
+        }
         //the player and the choice of a stream cover it too; the page they covered keeps its video paused
         vb.vPlayerScreen.close(PlayerScreenView.Exit.PAGE)
         if (vb.vVideoChoice.isOpen) {
@@ -1381,7 +1453,13 @@ class TvShell(private val host: BrowserShell.Host) : BrowserShell, ActionBar.Cal
 
     /** Lowest priority: Back on the remote opens and closes the bar */
     private val menuBackCallback = object : OnBackPressedCallback(true) {
-        override fun handleOnBackPressed() = toggleMenu()
+        override fun handleOnBackPressed() {
+            if (dashboardEnabled && vb.rlActionBar.isVisible && !menuOverlayClosing) {
+                if (controller.goBack()) hideMenuOverlay() else returnToDashboard()
+            } else {
+                toggleMenu()
+            }
+        }
     }
 
     /** Highest priority: leaves the direct navigation or the grab mode of the cursor */
@@ -1424,6 +1502,7 @@ class TvShell(private val host: BrowserShell.Host) : BrowserShell, ActionBar.Cal
         dispatcher.addCallback(activity, vb.vPlayerScreen.backCallback)
         //the voice input of the bookmarks search: Back cancels it
         dispatcher.addCallback(activity, bookmarksVoiceSearch.backCallback)
+        dispatcher.addCallback(activity, dashboardBack)
     }
 
     /**
@@ -1593,7 +1672,9 @@ class TvShell(private val host: BrowserShell.Host) : BrowserShell, ActionBar.Cal
                     vb.rlActionBar.visibility = View.INVISIBLE
                     returnToCurrentTab()
                     coverPage(false)
-                    if (findInPage.isOpen) vb.vFindBar.focusField() else focusPage()
+                    if (!dashboardShowing) {
+                        if (findInPage.isOpen) vb.vFindBar.focusField() else focusPage()
+                    }
                 }
                 .start()
     }

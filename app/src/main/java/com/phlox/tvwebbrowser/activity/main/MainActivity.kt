@@ -218,7 +218,9 @@ class MainActivity : AppCompatActivity(), BrowserShell.Host {
         autoUpdateModel = ActiveModelsRepository.get(AutoUpdateModel::class, this)
         uiHandler = Handler(Looper.getMainLooper())
         shell = when (uiMode) {
-            UiMode.TV -> TvShell(this)
+            UiMode.TV -> TvShell(this, dashboardEnabled = space == BrowserSpace.MAIN,
+                startOnDashboard = intent.data == null && !intent.getBooleanExtra(KEY_SHOW_DOWNLOADS, false) &&
+                    !intent.getBooleanExtra(KEY_SHOW_PIP_PLAYER, false))
             UiMode.PHONE -> PhoneShell(this)
         }
         requestedOrientation = shell.screenOrientation
@@ -724,7 +726,7 @@ class MainActivity : AppCompatActivity(), BrowserShell.Host {
         shell.showBusy(false)
 
         if (intent.data == null) {
-            controller.selectStartTab()
+            if (!shell.launcherVisible) controller.selectStartTab()
         } else {
             handleIntent(intent)
         }
@@ -752,7 +754,7 @@ class MainActivity : AppCompatActivity(), BrowserShell.Host {
     }
 
     private fun handleIntent(intent: Intent) {
-        Log.d(TAG, "handleIntent: " + intent.data?.buildUpon()?.fragment(null)?.build())
+        if (shell.launcherVisible) shell.showPage()
         val url = intent.data.toString()
         //a tile of a home screen channel: the tab that is there already (the tabs of the channel are those
         //of the main profile, their ids mean nothing in another one)
@@ -1022,6 +1024,7 @@ class MainActivity : AppCompatActivity(), BrowserShell.Host {
                     //where the window gives Back to its callbacks, fullscreenOverlayBack does the same
                     return true
                 }
+                if (shell.launcherVisible) return localCallback.dispatchKeyEvent(event)
                 if (!keyCodeBackNavigation && shell.dispatchKeyEvent(event)) {
                     return true
                 }

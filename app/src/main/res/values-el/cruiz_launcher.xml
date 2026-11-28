@@ -1,0 +1,11 @@
+<resources>
+    <string name="cruiz_home">Αρχική</string>
+    <string name="cruiz_empty">Δεν υπάρχουν αποθηκευμένες πηγές</string>
+    <string name="cruiz_empty_hint">Ανοίξτε έναν ιστότοπο για να ξεκινήσετε την περιήγηση.</string>
+    <string name="cruiz_open_url">Άνοιγμα URL</string>
+    <string name="cruiz_reopen">Άνοιγμα τελευταίας σελίδας ξανά</string>
+    <string name="cruiz_resume">Επιστροφή στη σελίδα</string>
+    <string name="cruiz_invalid">Εισαγάγετε μια πλήρη διεύθυνση HTTP ή HTTPS χωρίς όνομα χρήστη ή κωδικό πρόσβασης.</string>
+    <string name="cruiz_http">Αυτή η σύνδεση HTTP δεν είναι κρυπτογραφημένη.</string>
+    <string name="cruiz_source_credit">Το CruizTV χρησιμοποιεί τον πηγαίο κώδικα του TV Bro</string>
+</resources>

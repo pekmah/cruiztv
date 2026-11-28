@@ -1466,7 +1466,7 @@ class SettingsNavigator(
             sections += Section(string(R.string.settings_group_updates), rows)
         }
         sections += Section(string(R.string.settings_group_links), listOf(
-            Row.Link(Key.LINK_SOURCE, string(R.string.settings_source_code), URL_SOURCE),
+            Row.Link(Key.LINK_SOURCE, string(R.string.cruiz_source_credit), URL_SOURCE),
             Row.Link(Key.LINK_SUPPORT, string(R.string.settings_support_author), URL_SUPPORT_AUTHOR),
             Row.Link(Key.LINK_ICON, string(R.string.why_icon_changed), URL_WHY_ICON),
             Row.Link(Key.LINK_LICENSE, string(R.string.settings_license), URL_LICENSE),

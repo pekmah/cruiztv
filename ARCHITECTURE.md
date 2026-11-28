@@ -1,7 +1,7 @@
 # CruizTV — Product & Software Architecture
 
 **Version:** 1.1 · MVP engineering specification  
-**Status:** Phase 0 verified on 28 November 2026. Phase 1 is next.  
+**Status:** Phase 0 verified. Phase 1 implemented on 28 November 2026. See the [phase review](docs/IMPLEMENTATION_LOG.md#phase-1--tv-launcher-foundation).\
 **Target:** TCL Smart TV Pro (G08), Android 12 / API 31  
 **Stack:** Kotlin, Jetpack Compose for TV, Android Jetpack, TV Bro fork  
 **Working product name:** CruizTV (previous design references use StreamNest)  
@@ -543,7 +543,7 @@ Implement each phase in a separate reviewable commit/PR. Do not advance past a f
 | Phase | Deliverables | Gate |
 |---|---|---|
 | 0 — Baseline · verified | Unmodified WebView build, toolchain, license, integration map, emulator and TCL smoke tests. | Build, regression counts and controlled playback recorded. Owner sites and physical remote acceptance remain open. |
-| 1 — Foundation · next | TV Compose host, empty launcher, Open URL, theme/focus, fork ID/branding and updater removal. Add selected-variant assemble, JVM suites and lint to CI. | Pass the session and focus check below. Verify external VIEW intents, phone entry, both TV sizes, updater configuration and launcher timing. |
+| 1 — Foundation · implemented | TV Compose host, empty launcher, Open URL, theme/focus, fork ID/branding and updater removal. Add selected-variant assemble, JVM suites and lint to CI. | Pass the session and focus check below. Verify external VIEW intents, phone entry, both TV sizes, updater configuration and launcher timing. |
 | 2 — Local sources | Add the source DAO through the active profile, export the Room schema, implement Add/Edit, Manage, search, filters and ordering. Set and inspect the backup rules in §10. | Migrate a populated prior schema with existing tabs, history and bookmarks intact. Verify duplicate/concurrent saves, restart persistence, profile isolation and focus after edit/delete. |
 | 3 — Home & settings | Wire pinned sources, favorites, real visits, quick actions, scoped clearing and credits. | One OK opens an enabled source. Back restores the invoking card. Verify empty states, preferences after restart and screenshots on TV. |
 | 4 — Browser integration | Extend the Phase 1 adapter with toolbar, address entry, progress, errors, site protection and immersive mode. | Verify Back/Forward/Stop, chrome-to-page focus, same-host and redirect policy in §10, TLS handling and authorized-site compatibility. Record pending cases by site. |
@@ -576,7 +576,7 @@ Phase reports in `docs/IMPLEMENTATION_LOG.md`: objective, actual files changed, 
 | Baseline and engine | TV Bro 3.1.0 (86) generic WebView is pinned in §3. Evaluate a separate Gecko build only if target-site evidence warrants it. |
 | Protection and player controls | Host override and global fallback are verified in source (§10). Validate effective filtering and playback controls on controlled pages and owner sites in Phases 4–6. |
 | Release identity and assets | CruizTV and `com.cruizp.tv` are proposed. Confirm the production identity and use licensed launcher artwork before distribution. |
-| Fork performance and delivery | Only the upstream debug APK has baseline measurements. First usable Compose focus is a Phase 1 measurement. Signed installation and upgrade belong to Phase 7. |
+| Fork performance and delivery | Phase 1 measured first usable launcher focus on the TCL. Cold startup exceeds the proposed target. The phase review records the samples. Signed installation and upgrade belong to Phase 7. |
 
 ## 18. Reference material
 
@@ -598,6 +598,6 @@ Use the pinned build and source map in §3 when a moving reference differs from 
 
 ## 19. Next implementation task
 
-Begin with Phase 1 in §15. Use the verified WebView variant and the actual integration points in the baseline. Deliver the empty-launcher round trip and record its review in `docs/IMPLEMENTATION_LOG.md`. Phase 2 starts after that review.
+The next implementation phase is the local source library in §15. Use the active profile’s Room database and retain the session and focus behavior established by Phase 1. Carry the measured cold-start gap into performance work. [Phase 1 review](docs/IMPLEMENTATION_LOG.md#phase-1--tv-launcher-foundation)
 
 **Definition of MVP success:** on a verified compatible TCL, the owner can save a website, launch it with the remote, browse using reliable real controls and protection, enter/exit video fullscreen, and return to the correct launcher state. All displayed options are backed by actual capabilities; the application persists its local settings and sources, and is installable as a signed TV APK. No backend or unsupported streaming promises.

@@ -1,6 +1,7 @@
 plugins {
     id("tvbro.android.application")
     alias(libs.plugins.ksp)
+    alias(libs.plugins.kotlin.compose)
 }
 
 /** Picture-in-picture of the built-in player: `BuildConfig.PICTURE_IN_PICTURE` and its activities in the manifest */
@@ -13,7 +14,7 @@ android {
     namespace = "com.phlox.tvwebbrowser"
 
     defaultConfig {
-        applicationId = "com.phlox.tvwebbrowser"
+        applicationId = "com.cruizp.tv"
         versionCode = 86
         versionName = "3.1.0"
     }
@@ -60,7 +61,7 @@ android {
         create("generic") {
             dimension = "appstore"
             isDefault = true
-            buildConfigField("Boolean", "BUILT_IN_AUTO_UPDATE", "true")
+            buildConfigField("Boolean", "BUILT_IN_AUTO_UPDATE", "false")
             pictureInPicture(true)
         }
         create("google") {
@@ -95,8 +96,14 @@ android {
     }
 
     buildFeatures {
+        compose = true
         viewBinding = true
         buildConfig = true
+    }
+
+    lint {
+        // Only errors reproduced on the pinned, untouched WebView build.
+        baseline = file("lint-baseline.xml")
     }
 
     testOptions {
@@ -126,6 +133,10 @@ dependencies {
 
     implementation(fileTree(mapOf("dir" to "libs", "include" to listOf("*.jar"))))
 
+    implementation(platform(libs.androidx.compose.bom))
+    implementation(libs.androidx.compose.foundation)
+    implementation(libs.androidx.compose.ui)
+    implementation(libs.androidx.tv.material)
     implementation(libs.androidx.appcompat)
     implementation(libs.androidx.webkit)
     implementation(libs.androidx.constraintlayout)

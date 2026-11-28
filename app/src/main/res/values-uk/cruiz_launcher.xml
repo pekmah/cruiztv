@@ -1,0 +1,11 @@
+<resources>
+    <string name="cruiz_home">Головна</string>
+    <string name="cruiz_empty">Немає збережених джерел</string>
+    <string name="cruiz_empty_hint">Відкрийте сайт, щоб розпочати перегляд.</string>
+    <string name="cruiz_open_url">Відкрити URL</string>
+    <string name="cruiz_reopen">Знову відкрити останню сторінку</string>
+    <string name="cruiz_resume">Повернутися на сторінку</string>
+    <string name="cruiz_invalid">Введіть повну HTTP- або HTTPS-адресу без імені користувача й пароля.</string>
+    <string name="cruiz_http">Це HTTP-з’єднання не зашифроване.</string>
+    <string name="cruiz_source_credit">CruizTV використовує вихідний код TV Bro</string>
+</resources>
