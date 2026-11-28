@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="username">Nome de utilizador</string>
+    <string name="password">Palavra-passe</string>
+    <string name="connection_isnt_secure">A ligação não é segura</string>
+    <string name="back_to_safety">Voltar à segurança</string>
+    <string name="hostname">Nome do anfitrião</string>
+    <string name="details">Detalhes</string>
+    <string name="error_page_insecure_message">Atacantes podem estar a tentar roubar as suas informações deste site</string>
+    <string name="error_page_error_code">Código do erro</string>
+    <string name="error_page_try_again">Tentar novamente</string>
+    <string name="error_page_reload">Recarregar</string>
+    <string name="error_page_back">Voltar</string>
+    <string name="error_page_dangerous_title">Site perigoso</string>
+    <string name="error_page_dangerous_message">Este site foi denunciado como perigoso: pode tentar roubar as suas informações ou danificar o seu dispositivo</string>
+    <string name="error_page_crashed_title">Esta página falhou</string>
+    <string name="error_page_crashed_message">A página pode ter ficado sem memória. Recarregue-a para tentar novamente</string>
+    <string name="error_page_network_title">Não é possível aceder a este site</string>
+    <string name="error_page_network_message">Verifique a ligação de rede e tente novamente</string>
+    <string name="error_page_generic_title">Não é possível abrir esta página</string>
+    <string name="error_page_generic_message">Ocorreu um erro ao carregar esta página</string>
+    <string name="site_blocked_title">Este site está bloqueado</string>
+    <string name="site_blocked_message">Está numa lista de sites que este perfil não abre.</string>
+    <string name="site_blocked_category">Categoria</string>
+    <string name="site_blocked_ask">Perguntar a um encarregado</string>
+    <string name="site_category_adult">Conteúdo para adultos</string>
+    <string name="site_category_gambling">Jogos de azar</string>
+    <string name="site_category_threats">Burlas e malware</string>
+    <string name="site_category_bypass">VPN e proxies</string>
+    <string name="site_category_custom">Lista própria</string>
+    <string name="site_not_allowed_title">Este site não é permitido</string>
+    <string name="site_not_allowed_message">Este perfil só abre os sites que um adulto permitiu.</string>
+</resources>

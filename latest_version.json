@@ -1,0 +1,66 @@
+{
+  "channels": [
+    {
+      "name": "release",
+      "latestVersionName": "v3.1.0",
+      "latestVersionCode": 86,
+      "minAPI": 24,
+      "url": "https://github.com/truefedex/tv-bro/releases/download/v3.1.0/tvbro-3.1.0-generic-geckoExcluded.apk",
+      "variants": {
+        "geckoIncluded": {
+          "minAPI": 26,
+          "url": "https://github.com/truefedex/tv-bro/releases/download/v3.1.0/tvbro-3.1.0-generic-geckoIncluded-armeabi-v7a.apk",
+          "urls": [
+            "https://github.com/truefedex/tv-bro/releases/download/v3.1.0/tvbro-3.1.0-generic-geckoIncluded-arm64-v8a.apk",
+            "https://github.com/truefedex/tv-bro/releases/download/v3.1.0/tvbro-3.1.0-generic-geckoIncluded-x86_64.apk"
+          ]
+        }
+      }
+    },
+    {
+      "name": "beta",
+      "latestVersionName": "v3.1.0",
+      "latestVersionCode": 86,
+      "minAPI": 24,
+      "url": "https://github.com/truefedex/tv-bro/releases/download/v3.1.0/tvbro-3.1.0-generic-geckoExcluded.apk",
+      "variants": {
+        "geckoIncluded": {
+          "minAPI": 26,
+          "url": "https://github.com/truefedex/tv-bro/releases/download/v3.1.0/tvbro-3.1.0-generic-geckoIncluded-armeabi-v7a.apk",
+          "urls": [
+            "https://github.com/truefedex/tv-bro/releases/download/v3.1.0/tvbro-3.1.0-generic-geckoIncluded-arm64-v8a.apk",
+            "https://github.com/truefedex/tv-bro/releases/download/v3.1.0/tvbro-3.1.0-generic-geckoIncluded-x86_64.apk"
+          ]
+        }
+      }
+    }
+  ],
+
+  "changelog": [
+    {
+      "versionCode": 86,
+      "versionName": "v3.1.0",
+      "changes": "* Kids profile behind a PIN (TV interface): own tabs, bookmarks, history and sign-ins, site filters\n* Custom DNS: DNS-over-HTTPS servers (Cloudflare, Google, AdGuard, Quad9, DNS.SB or your own)\n* Clear browsing data of each profile from the settings or a hotkey\n* New cursor setting: act as a mouse or a finger\n* Channel +/- keys of remotes page up and down; new hotkey to toggle direct navigation\n* \"+\" in the empty places of home page bookmarks adds a bookmark\n* The whole app runs in one process: faster switching to incognito mode, less memory used\n* WebView version: incognito mode and the kids profile need WebView 119 or newer\n* Bugfixes and minor UI improvements"
+    },
+    {
+      "versionCode": 85,
+      "versionName": "v3.0.7",
+      "changes": "* Bugfixes and minor UI improvements"
+    },
+    {
+      "versionCode": 84,
+      "versionName": "v3.0.6",
+      "changes": "* Bugfixes and minor UI improvements\n* Updated: default user-agent, cursor behavior, adblocker popup and windows blocking"
+    },
+    {
+      "versionCode": 83,
+      "versionName": "v3.0.5",
+      "changes": "* Major redesign\\n* GeckoView based version extracted to separate app variant\\n* Cursor behavior improvements\\n* Mobile/Desktop view for pages\\n* New ad blocker optimized for TV\\n* Resumable downloads, custom downloads folder\\n* Export and import bookmarks, bookmark folders\\n* Embedded optimized video player\\n* Support for HTTP proxy\\n* New languages support\\n* Integrated Qwant and selected as default search engine for several regions\\n* Updated dependencies\\n* Target latest Android versions\\n* Bugfixes, optimizations, many other UI improvements\\n* v3.0.x: multiple usability and bug fixes"
+    },
+    {
+      "versionCode": 69,
+      "versionName": "v2.1.6",
+      "changes": "* Several bugfixes (handling physical keyboards, page preview rendering)"
+    }
+  ]
+}
